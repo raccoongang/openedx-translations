@@ -848,3 +848,14 @@ msgid "Click Cancel to return to this page without sending your information."
 msgstr ""
 "Натисніть «Скасувати», щоб повернутися на цю сторінку без надсилання "
 "інформації."
+
+#: lti_xblock.py:318
+msgid "Passport ID for a reusable keys."
+msgstr ""
+"Ідентифікатор реєстраційних даних (passport) для повторно використовуваних "
+"ключів."
+
+#: models.py:356
+msgid "LTI Configuration for 1.3 requires passport to be set."
+msgstr ""
+"Для конфігурації LTI 1.3 потрібно вказати реєстраційні дані (passport)."

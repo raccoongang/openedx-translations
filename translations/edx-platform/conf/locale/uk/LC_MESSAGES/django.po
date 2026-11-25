@@ -13411,3 +13411,1511 @@ msgstr[0] "Частково правильно ({progress} бал)"
 msgstr[1] "Частково правильно ({progress} бали)"
 msgstr[2] "Частково правильно ({progress} балів)"
 msgstr[3] "Частково правильно ({progress} бала)"
+
+#: cms/djangoapps/contentstore/admin.py:47
+#, python-brace-format
+msgid ""
+"Number of course outline regenerations successfully requested: {regenerates}"
+msgstr ""
+"Кількість успішно надісланих запитів на повторне створення структури курсу: "
+"{regenerates}"
+
+#: cms/djangoapps/contentstore/admin.py:51
+msgid "Regenerate selected course outlines"
+msgstr "Повторно створити структуру вибраних курсів"
+
+#: cms/djangoapps/contentstore/admin.py:60
+msgid "Regenerate *all* course outlines"
+msgstr "Повторно створити структуру *усіх* курсів"
+
+#: cms/djangoapps/contentstore/helpers.py:229
+#: cms/djangoapps/contentstore/views/component.py:287
+msgid "Problem Bank"
+msgstr "Банк задач"
+
+#: cms/djangoapps/contentstore/models.py:95
+msgid "Upstream context key i.e., learning_package/library key"
+msgstr "Ключ контексту джерела, тобто ключ навчального пакета/бібліотеки"
+
+#: cms/djangoapps/contentstore/models.py:157
+msgid ""
+"Upstream block usage key, this value cannot be null and useful to track "
+"upstream library blocks that do not exist yet"
+msgstr ""
+"Ключ використання блока-джерела; це значення не може бути порожнім і "
+"допомагає відстежувати блоки бібліотеки-джерела, які ще не існують"
+
+#: cms/djangoapps/contentstore/models.py:329
+msgid ""
+"Upstream block key (e.g. lct:...), this value cannot be null and is useful "
+"to track upstream library blocks that do not exist yet or were deleted."
+msgstr ""
+"Ключ блока-джерела (наприклад, lct:...); це значення не може бути порожнім і"
+" допомагає відстежувати блоки бібліотеки-джерела, які ще не існують або були"
+" видалені."
+
+#: cms/djangoapps/contentstore/models.py:336
+msgid "Container Link"
+msgstr "Посилання на контейнер"
+
+#: cms/djangoapps/contentstore/models.py:337
+msgid "Container Links"
+msgstr "Посилання на контейнери"
+
+#: cms/djangoapps/contentstore/models.py:570
+msgid "Linking status for course context key"
+msgstr "Стан зв'язків для ключа контексту курсу"
+
+#: cms/djangoapps/contentstore/models.py:575
+msgid "Status of links in given learning context/course."
+msgstr "Стан зв'язків у заданому навчальному контексті/курсі."
+
+#: cms/djangoapps/contentstore/models.py:581
+#: cms/djangoapps/contentstore/models.py:582
+msgid "Learning Context Links status"
+msgstr "Стан зв'язків навчальних контекстів"
+
+#. Translators: This is the status for a video which has duplicate token for
+#. youtube
+#: cms/djangoapps/contentstore/video_storage_handlers.py:133
+msgid "YouTube Duplicate"
+msgstr "Дублікат YouTube"
+
+#: cms/lib/xblock/upstream_sync.py:72
+msgid "Content is not linked to a Content Library."
+msgstr "Вміст не пов'язаний із бібліотекою контенту."
+
+#: cms/lib/xblock/upstream_sync.py:255
+msgid "Downstream is not an XBlock or is missing required UpstreamSyncMixin"
+msgstr ""
+"Цільовий елемент не є XBlock або не має обов'язкового UpstreamSyncMixin"
+
+#: cms/lib/xblock/upstream_sync.py:269
+msgid "Reference to linked library item is malformed"
+msgstr "Посилання на пов'язаний елемент бібліотеки має неправильний формат"
+
+#: cms/lib/xblock/upstream_sync.py:275
+msgid ""
+"Updating content with children is not yet supported unless the upstream is a"
+" container."
+msgstr ""
+"Оновлення вмісту з дочірніми елементами поки не підтримується, якщо джерело "
+"не є контейнером."
+
+#: cms/lib/xblock/upstream_sync.py:281
+msgid "Linked upstream library block was not found in the system"
+msgstr "Пов'язаний блок бібліотеки-джерела не знайдено в системі"
+
+#: cms/lib/xblock/upstream_sync.py:288
+msgid "Linked upstream library container was not found in the system"
+msgstr "Пов'язаний контейнер бібліотеки-джерела не знайдено в системі"
+
+#: cms/lib/xblock/upstream_sync.py:301
+#, python-brace-format
+msgid ""
+"Content type mismatch: {downstream_id} ({downstream_type}) cannot be linked "
+"to {upstream_id}."
+msgstr ""
+"Невідповідність типу вмісту: {downstream_id} ({downstream_type}) не можна "
+"пов'язати з {upstream_id}."
+
+#: cms/lib/xblock/upstream_sync_block.py:108
+msgid "Linked library item could not be loaded: {}"
+msgstr "Не вдалося завантажити пов'язаний елемент бібліотеки: {}"
+
+#: common/djangoapps/course_modes/models.py:94
+msgid "Lock upgrade deadline date"
+msgstr "Зафіксувати кінцевий термін оновлення"
+
+#: common/djangoapps/course_modes/models.py:96
+msgid ""
+"OPTIONAL: Set to True to lock in the explicitly defined upgrade deadline "
+"date. Set to False if there is no upgrade deadline or to use the default "
+"upgrade deadline."
+msgstr ""
+"НЕОБОВ'ЯЗКОВО: установіть True, щоб зафіксувати явно заданий кінцевий термін"
+" оновлення. Установіть False, якщо кінцевого терміну оновлення немає або "
+"слід використовувати типовий."
+
+#: common/djangoapps/course_modes/models.py:133
+msgid ""
+"OPTIONAL: This is the Android SKU registered on play store for this mode of "
+"the course. Leave this blank if the course has not yet been migrated to the "
+"ecommerce service."
+msgstr ""
+"НЕОБОВ'ЯЗКОВО: це Android SKU, зареєстрований у Play Store для цього режиму "
+"курсу. Залиште поле порожнім, якщо курс ще не перенесено до служби "
+"електронної комерції."
+
+#: common/djangoapps/course_modes/models.py:145
+msgid ""
+"OPTIONAL: This is the iOS SKU registered on app store for this mode of the "
+"course.  Leave this blank if the course has not yet been migrated to the "
+"ecommerce service."
+msgstr ""
+"НЕОБОВ'ЯЗКОВО: це iOS SKU, зареєстрований в App Store для цього режиму "
+"курсу. Залиште поле порожнім, якщо курс ще не перенесено до служби "
+"електронної комерції."
+
+#: common/djangoapps/course_modes/models.py:258
+#, python-brace-format
+msgid ""
+"The {course_mode} course mode has a minimum price of {min_price}. You must "
+"set a price greater than or equal to {min_price}."
+msgstr ""
+"Мінімальна ціна для режиму курсу {course_mode} становить {min_price}. "
+"Установіть ціну, не меншу за {min_price}."
+
+#: common/djangoapps/student/admin.py:657
+#, python-format
+msgid "%(count)d student account was unlocked."
+msgid_plural "%(count)d student accounts were unlocked."
+msgstr[0] "Розблоковано %(count)d обліковий запис студента."
+msgstr[1] "Розблоковано %(count)d облікові записи студентів."
+msgstr[2] "Розблоковано %(count)d облікових записів студентів."
+msgstr[3] "Розблоковано %(count)d облікового запису студентів."
+
+#: common/djangoapps/student/admin.py:714
+#, python-brace-format
+msgid ""
+"Please add a key/value 'THIRD_PARTY_AUTH_ONLY_DOMAIN/{site_email_domain}' in"
+" SiteConfiguration model's site_values field."
+msgstr ""
+"Додайте пару ключ/значення "
+"'THIRD_PARTY_AUTH_ONLY_DOMAIN/{site_email_domain}' у поле site_values моделі"
+" SiteConfiguration."
+
+#: common/djangoapps/student/models/course_enrollment.py:1763
+msgid ""
+"It expect that the data will be provided in a csv file format with"
+"                     first row being the header and columns will be as "
+"follows:                     user_id, username, email, course_id, "
+"is_verified, verification_date"
+msgstr ""
+"Очікується, що дані будуть надані у форматі CSV, де перший рядок є "
+"заголовком, а стовпці такі: user_id, username, email, course_id, "
+"is_verified, verification_date"
+
+#: common/djangoapps/student/models/course_enrollment.py:1777
+msgid ""
+"It expect that the data will be provided in a csv file format with"
+"                     first row being the header and columns will be as "
+"follows:                     course_id, username, mode"
+msgstr ""
+"Очікується, що дані будуть надані у форматі CSV, де перший рядок є "
+"заголовком, а стовпці такі: course_id, username, mode"
+
+#: common/djangoapps/student/models/user.py:1745
+msgid ""
+"An employee (a user whose email has current site's domain name) whose email "
+"exists in this model, can be able to login from login screen through email "
+"and password. And if any employee's email doesn't exist in this model then "
+"that employee can login via third party authentication backend only."
+msgstr ""
+"Працівник (користувач, чия електронна адреса має доменне ім'я поточного "
+"сайту), електронна адреса якого є в цій моделі, може входити на сторінці "
+"входу за допомогою електронної адреси та пароля. Якщо електронної адреси "
+"працівника в цій моделі немає, він може входити лише через сторонній сервіс "
+"автентифікації."
+
+#: common/djangoapps/student/models/user.py:1760
+msgid ""
+"It expect that the data will be provided in a csv file format with"
+"                     first row being the header and columns will be as "
+"follows:                     username, current_email, desired_email"
+msgstr ""
+"Очікується, що дані будуть надані у форматі CSV, де перший рядок є "
+"заголовком, а стовпці такі: username, current_email, desired_email"
+
+#: common/djangoapps/third_party_auth/models.py:158
+msgid ""
+"optional. If this provider is an Organization, this attribute can be used "
+"reference users in that Organization"
+msgstr ""
+"необов'язково. Якщо цей провайдер є організацією, цей атрибут можна "
+"використовувати для посилання на користувачів цієї організації"
+
+#: common/djangoapps/third_party_auth/models.py:244
+msgid ""
+"IDPs with this set to True will be excluded from the dropdown IDP selection "
+"in the EnterpriseCustomer Django Admin form."
+msgstr ""
+"Постачальники ідентифікації (IDP), для яких установлено True, не "
+"відображатимуться у випадному списку вибору IDP у формі EnterpriseCustomer "
+"адмінпанелі Django."
+
+#: common/djangoapps/third_party_auth/models.py:629
+msgid "A configuration nickname."
+msgstr "Псевдонім конфігурації."
+
+#: lms/djangoapps/course_home_api/admin.py:21
+msgid ""
+"These define the context to disable the frontend-app-learning progress "
+"page.If no values are set, then the configuration applies globally. If a "
+"single value is set, then the configuration applies to all courses within "
+"that context. At most one value can be set at a time.<br>If multiple "
+"contexts apply to a course (for example, if configuration is specified for "
+"the course specifically, and for the org that the course is in, then the "
+"more specific context overrides the more general context."
+msgstr ""
+"Визначають контекст, у якому вимикається сторінка прогресу frontend-app-"
+"learning. Якщо значення не задано, конфігурація застосовується глобально. "
+"Якщо задано одне значення, конфігурація застосовується до всіх курсів у "
+"цьому контексті. Одночасно можна задати не більше одного значення.<br>Якщо "
+"до курсу застосовується кілька контекстів (наприклад, конфігурацію задано і "
+"для самого курсу, і для організації, до якої він належить), то конкретніший "
+"контекст має пріоритет над загальнішим."
+
+#: lms/djangoapps/course_home_api/admin.py:33
+#: openedx/features/discounts/admin.py:34
+msgid ""
+"If any of these values is left empty or \"Unknown\", then their value at "
+"runtime will be retrieved from the next most specific context that applies. "
+"For example, if \"Disabled\" is left as \"Unknown\" in the course context, "
+"then that course will be Disabled only if the org that it is in is Disabled."
+msgstr ""
+"Якщо будь-яке з цих значень залишено порожнім або «Unknown», під час роботи "
+"його значення буде взято з наступного конкретнішого контексту, що "
+"застосовується. Наприклад, якщо в контексті курсу для «Disabled» залишено "
+"«Unknown», то курс буде вимкнено лише тоді, коли вимкнено організацію, до "
+"якої він належить."
+
+#: lms/djangoapps/course_home_api/models.py:22
+#: openedx/features/discounts/models.py:25
+msgid "Disabled"
+msgstr "Вимкнено"
+
+#: lms/djangoapps/courseware/models.py:564
+msgid "Financial Assistance Backend API Base URL."
+msgstr "Базова URL-адреса API бекенду фінансової допомоги."
+
+#: lms/djangoapps/courseware/models.py:572
+msgid ""
+"Username created for Financial Assistance Backend, e.g. "
+"financial_assistance_service_user."
+msgstr ""
+"Ім'я користувача, створене для бекенду фінансової допомоги, наприклад "
+"financial_assistance_service_user."
+
+#: lms/djangoapps/instructor/views/api.py:1109
+msgid ""
+"A usage key location for a section or a problem. If the location is a block "
+"that contains other blocks, (such as the course, section, subsection, or "
+"unit blocks) then all blocks under that block will be included in the "
+"report."
+msgstr ""
+"Розташування (usage key) розділу або задачі. Якщо розташування вказує на "
+"блок, що містить інші блоки (наприклад, курс, розділ, підрозділ або блок), "
+"до звіту буде включено всі блоки всередині нього."
+
+#: lms/djangoapps/instructor/views/api.py:1118
+msgid "A list of usage keys for the blocks to include in the report. "
+msgstr "Список ключів використання блоків, які слід включити до звіту. "
+
+#: lms/djangoapps/instructor/views/api.py:1126
+msgid ""
+"A list of problem/block types to generate the report for. This field can be "
+"omitted if the report should include details of allblock types. "
+msgstr ""
+"Список типів задач/блоків, для яких створюється звіт. Це поле можна не "
+"заповнювати, якщо звіт має містити дані про всі типи блоків. "
+
+#: lms/djangoapps/instructor/views/api.py:1137
+msgid "User-friendly text describing current status of report generation."
+msgstr "Зрозумілий опис поточного стану створення звіту."
+
+#: lms/djangoapps/instructor/views/api.py:1140
+msgid ""
+"A unique id for the report generation task. It can be used to query the "
+"latest report generation status."
+msgstr ""
+"Унікальний ідентифікатор завдання зі створення звіту. Його можна "
+"використати, щоб дізнатися актуальний стан створення звіту."
+
+#: lms/djangoapps/instructor/views/api.py:1166
+msgid ""
+"The provided parameters were invalid. Make sure you've provided at least one"
+" valid usage key for `problem_locations`."
+msgstr ""
+"Надано недійсні параметри. Переконайтеся, що вказали принаймні один дійсний "
+"ключ використання для `problem_locations`."
+
+#: lms/djangoapps/instructor/views/api.py:1169
+#: lms/djangoapps/instructor/views/api.py:2499
+#: lms/djangoapps/instructor/views/api.py:2709
+msgid "The requesting user is not authenticated."
+msgstr "Користувач, що надіслав запит, не автентифікований."
+
+#: lms/djangoapps/instructor/views/api.py:1170
+#: lms/djangoapps/instructor/views/api.py:2500
+#: lms/djangoapps/instructor/views/api.py:2710
+msgid "The requesting user lacks access to the course."
+msgstr "Користувач, що надіслав запит, не має доступу до курсу."
+
+#: lms/djangoapps/instructor/views/api.py:2417
+msgid "Current status of task."
+msgstr "Поточний стан завдання."
+
+#: lms/djangoapps/instructor/views/api.py:2418
+msgid "Identifies the kind of task being performed, e.g. rescoring."
+msgstr "Визначає тип виконуваного завдання, наприклад повторне оцінювання."
+
+#: lms/djangoapps/instructor/views/api.py:2419
+msgid "The celery ID for the task."
+msgstr "Ідентифікатор завдання в Celery."
+
+#: lms/djangoapps/instructor/views/api.py:2420
+msgid "The date and time when the task was created."
+msgstr "Дата й час створення завдання."
+
+#: lms/djangoapps/instructor/views/api.py:2423
+msgid ""
+"The input parameters for the task. The format and content of this data will "
+"depend on the kind of task being performed. For instanceit may contain the "
+"problem locations for a problem resources task."
+msgstr ""
+"Вхідні параметри завдання. Формат і вміст цих даних залежать від типу "
+"виконуваного завдання. Наприклад, вони можуть містити розташування задач для"
+" завдання з ресурсами задач."
+
+#: lms/djangoapps/instructor/views/api.py:2427
+msgid "The username of the user who initiated this task."
+msgstr "Ім'я користувача, який запустив це завдання."
+
+#: lms/djangoapps/instructor/views/api.py:2428
+msgid "The last knows state of the celery task."
+msgstr "Останній відомий стан завдання Celery."
+
+#: lms/djangoapps/instructor/views/api.py:2429
+msgid "Task duration information, if known"
+msgstr "Відомості про тривалість завдання, якщо відомо"
+
+#: lms/djangoapps/instructor/views/api.py:2430
+msgid "User-friendly task status information, if available."
+msgstr "Зрозуміла інформація про стан завдання, якщо доступна."
+
+#: lms/djangoapps/instructor/views/api.py:2439
+msgid "List of instructor tasks."
+msgstr "Список завдань викладача."
+
+#: lms/djangoapps/instructor/views/api.py:2673
+msgid "URL from which report can be downloaded."
+msgstr "URL-адреса, за якою можна завантажити звіт."
+
+#: lms/djangoapps/instructor/views/api.py:2675
+msgid "HTML anchor tag that contains the name and link."
+msgstr "HTML-тег посилання, що містить назву та посилання."
+
+#: lms/djangoapps/instructor/views/api.py:2684
+msgid "List of report downloads"
+msgstr "Список звітів для завантаження"
+
+#: lms/djangoapps/instructor/views/api.py:2698
+msgid "ID for the course whose reports need to be listed."
+msgstr "Ідентифікатор курсу, звіти якого потрібно показати."
+
+#: lms/djangoapps/instructor/views/api.py:2704
+msgid ""
+"Filter results to only return details of for the report with the specified "
+"name."
+msgstr ""
+"Фільтрувати результати, щоб повертати дані лише про звіт із зазначеною "
+"назвою."
+
+#: lms/djangoapps/instructor/views/serializer.py:344
+msgid "The URL name of the problem to reset."
+msgstr "URL-назва задачі, яку потрібно скинути."
+
+#: lms/djangoapps/lms_xblock/mixin.py:56
+msgid "Whether to display this block in the table of contents"
+msgstr "Чи показувати цей блок у змісті"
+
+#. Translators: "TOC" stands for "Table of Contents"
+#: lms/djangoapps/lms_xblock/mixin.py:62
+msgid ""
+"What format this block is in (used for deciding which grader to apply, and "
+"what to show in the TOC)"
+msgstr ""
+"Формат цього блока (використовується, щоб визначити, яку систему оцінювання "
+"застосувати і що показувати в змісті)"
+
+#: lms/djangoapps/lti_provider/models.py:39
+msgid ""
+"When checked, the LTI content will load only for learners who have an "
+"account in this instance. This is required only for linking learner accounts"
+" with the LTI consumer. See the Open edX LTI Provider documentation for more"
+" details."
+msgstr ""
+"Якщо позначено, LTI-контент завантажуватиметься лише для студентів, які "
+"мають обліковий запис у цьому екземплярі. Це потрібно лише для зв'язування "
+"облікових записів студентів зі споживачем LTI. Докладніше див. у "
+"документації Open edX LTI Provider."
+
+#: lms/djangoapps/program_enrollments/models.py:57
+msgid "One of user or external_user_key must not be null."
+msgstr "Одне з полів user або external_user_key має бути заповнене."
+
+#: lms/djangoapps/user_tours/models.py:20
+msgid "Show new user tour"
+msgstr "Показати ознайомчий тур для нових користувачів"
+
+#: openedx/core/djangoapps/auth_exchange/forms.py:72
+#, python-format
+msgid "'%s' is not a valid scope."
+msgstr "'%s' не є дійсною областю доступу (scope)."
+
+#: openedx/core/djangoapps/config_model_utils/admin.py:41
+#, python-brace-format
+msgid ""
+"These define the context to enable this configuration on. If no values are "
+"set, then the configuration applies globally. If a single value is set, then"
+" the configuration applies to all courses within that context. At most one "
+"value can be set at a time.{br}If multiple contexts apply to a course (for "
+"example, if configuration is specified for the course specifically, and for "
+"the org that the course is in, then the more specific context overrides the "
+"more general context."
+msgstr ""
+"Визначають контекст, у якому вмикається ця конфігурація. Якщо значення не "
+"задано, конфігурація застосовується глобально. Якщо задано одне значення, "
+"конфігурація застосовується до всіх курсів у цьому контексті. Одночасно "
+"можна задати не більше одного значення.{br}Якщо до курсу застосовується "
+"кілька контекстів (наприклад, конфігурацію задано і для самого курсу, і для "
+"організації, до якої він належить), то конкретніший контекст має пріоритет "
+"над загальнішим."
+
+#: openedx/core/djangoapps/config_model_utils/admin.py:53
+msgid ""
+"If any of these values are left empty or \"Unknown\", then their value at "
+"runtime will be retrieved from the next most specific context that applies. "
+"For example, if \"Enabled\" is left as \"Unknown\" in the course context, "
+"then that course will be Enabled only if the org that it is in is Enabled."
+msgstr ""
+"Якщо будь-яке з цих значень залишено порожнім або «Unknown», під час роботи "
+"його значення буде взято з наступного конкретнішого контексту, що "
+"застосовується. Наприклад, якщо в контексті курсу для «Enabled» залишено "
+"«Unknown», то курс буде ввімкнено лише тоді, коли ввімкнено організацію, до "
+"якої він належить."
+
+#: openedx/core/djangoapps/config_model_utils/models.py:43
+#, python-format
+msgid "%(value)s should have the form ORG+COURSE"
+msgstr "%(value)s має бути у форматі ORG+COURSE"
+
+#: openedx/core/djangoapps/config_model_utils/models.py:72
+msgid "Configure values for all course runs associated with this site."
+msgstr ""
+"Налаштувати значення для всіх запусків курсів, пов'язаних із цим сайтом."
+
+#: openedx/core/djangoapps/config_model_utils/models.py:81
+msgid ""
+"Configure values for all course runs associated with this Organization. This"
+" is the organization string (i.e. edX, MITx)."
+msgstr ""
+"Налаштувати значення для всіх запусків курсів, пов'язаних із цією "
+"організацією. Це рядок організації (наприклад, edX, MITx)."
+
+#: openedx/core/djangoapps/config_model_utils/models.py:90
+msgid "Course in Org"
+msgstr "Курс в організації"
+
+#: openedx/core/djangoapps/config_model_utils/models.py:92
+msgid ""
+"Configure values for all course runs associated with this course. This is "
+"should be formatted as 'org+course' (i.e. MITx+6.002x, HarvardX+CS50)."
+msgstr ""
+"Налаштувати значення для всіх запусків курсів, пов'язаних із цим курсом. "
+"Значення має бути у форматі 'org+course' (наприклад, MITx+6.002x, "
+"HarvardX+CS50)."
+
+#: openedx/core/djangoapps/config_model_utils/models.py:104
+msgid ""
+"Configure values for this course run. This should be formatted as the "
+"CourseKey (i.e. course-v1://MITx+6.002x+2019_Q1)"
+msgstr ""
+"Налаштувати значення для цього запуску курсу. Значення має бути у форматі "
+"CourseKey (наприклад, course-v1://MITx+6.002x+2019_Q1)"
+
+#: openedx/core/djangoapps/content/learning_sequences/admin.py:31
+msgid "Courses with Errors"
+msgstr "Курси з помилками"
+
+#: openedx/core/djangoapps/content/learning_sequences/apps.py:10
+msgid "Learning Sequences and Outlines"
+msgstr "Навчальні послідовності та структури"
+
+#: openedx/core/djangoapps/content/search/models.py:28
+msgid ""
+"Numeric ID for each Course / Library context. This ID will generally require"
+" fewer bits than the full LearningContextKey, allowing more courses and "
+"libraries to be represented in content search filters."
+msgstr ""
+"Числовий ідентифікатор для кожного контексту курсу/бібліотеки. Зазвичай "
+"такий ідентифікатор займає менше бітів, ніж повний LearningContextKey, що "
+"дає змогу представити більше курсів і бібліотек у фільтрах пошуку контенту."
+
+#: openedx/core/djangoapps/content_libraries/api/libraries.py:533
+msgid "Cannot change or remove the access level for the only admin."
+msgstr ""
+"Не можна змінити або видалити рівень доступу для єдиного адміністратора."
+
+#: openedx/core/djangoapps/content_libraries/constants.py:16
+msgid "Creative Commons Attribution 4.0"
+msgstr "Creative Commons Attribution 4.0 (Із зазначенням авторства)"
+
+#: openedx/core/djangoapps/content_libraries/constants.py:17
+msgid "Creative Commons Attribution-NonCommercial 4.0"
+msgstr ""
+"Creative Commons Attribution-NonCommercial 4.0 (Із зазначенням авторства — "
+"Некомерційна)"
+
+#: openedx/core/djangoapps/content_libraries/constants.py:18
+msgid "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0"
+msgstr ""
+"Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 (Із зазначенням"
+" авторства — Некомерційна — Без похідних)"
+
+#: openedx/core/djangoapps/content_libraries/constants.py:19
+msgid "Creative Commons Attribution-NonCommercial-ShareAlike 4.0"
+msgstr ""
+"Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (Із зазначенням "
+"авторства — Некомерційна — Поширення на тих самих умовах)"
+
+#: openedx/core/djangoapps/content_libraries/constants.py:20
+msgid "Creative Commons Attribution-NoDerivatives 4.0"
+msgstr ""
+"Creative Commons Attribution-NoDerivatives 4.0 (Із зазначенням авторства — "
+"Без похідних)"
+
+#: openedx/core/djangoapps/content_libraries/constants.py:21
+msgid "Creative Commons Attribution-ShareAlike 4.0"
+msgstr ""
+"Creative Commons Attribution-ShareAlike 4.0 (Із зазначенням авторства — "
+"Поширення на тих самих умовах)"
+
+#: openedx/core/djangoapps/content_libraries/models.py:201
+msgid "Administer users and author content"
+msgstr "Керування користувачами та створення контенту"
+
+#: openedx/core/djangoapps/content_libraries/models.py:223
+msgid "One and only one of 'user' and 'group' must be set."
+msgstr "Має бути задано одне й лише одне з полів 'user' та 'group'."
+
+#: openedx/core/djangoapps/content_libraries/models.py:251
+msgid "Task was created, but not queued to run."
+msgstr "Завдання створено, але не поставлено в чергу."
+
+#: openedx/core/djangoapps/content_libraries/models.py:252
+msgid "Task was created and queued to run."
+msgstr "Завдання створено та поставлено в чергу."
+
+#: openedx/core/djangoapps/content_libraries/models.py:254
+msgid "Task finished, but some blocks failed to import."
+msgstr "Завдання завершено, але деякі блоки не вдалося імпортувати."
+
+#: openedx/core/djangoapps/content_libraries/models.py:255
+msgid "Task finished successfully."
+msgstr "Завдання успішно завершено."
+
+#: openedx/core/djangoapps/content_libraries/models.py:262
+msgid "state"
+msgstr "стан"
+
+#: openedx/core/djangoapps/content_libraries/models.py:263
+msgid "The state of the block import task."
+msgstr "Стан завдання імпорту блоків."
+
+#: openedx/core/djangoapps/content_libraries/models.py:269
+msgid "A float from 0.0 to 1.0 representing the task progress."
+msgstr "Число від 0.0 до 1.0, що відображає прогрес завдання."
+
+#: openedx/core/djangoapps/content_libraries/models.py:276
+msgid "ID of the imported course."
+msgstr "Ідентифікатор імпортованого курсу."
+
+#: openedx/core/djangoapps/content_libraries/models.py:358
+msgid "lti platform identifier"
+msgstr "ідентифікатор платформи LTI"
+
+#: openedx/core/djangoapps/content_libraries/models.py:359
+msgid "The LTI platform identifier to which this profile belongs to."
+msgstr "Ідентифікатор платформи LTI, до якої належить цей профіль."
+
+#: openedx/core/djangoapps/content_libraries/models.py:366
+msgid "The LTI client identifier generated by the LTI platform."
+msgstr "Ідентифікатор клієнта LTI, згенерований платформою LTI."
+
+#: openedx/core/djangoapps/content_libraries/models.py:371
+msgid "subject identifier"
+msgstr "ідентифікатор суб'єкта"
+
+#: openedx/core/djangoapps/content_libraries/models.py:372
+msgid ""
+"Identifies the entity that initiated the launch request, commonly a user."
+msgstr ""
+"Визначає суб'єкт, який ініціював запит на запуск, зазвичай користувача."
+
+#: openedx/core/djangoapps/content_libraries/models.py:475
+msgid ""
+"The authorized LTI profile that launched the resource (identifies the user)."
+msgstr ""
+"Авторизований профіль LTI, який запустив ресурс (визначає користувача)."
+
+#: openedx/core/djangoapps/content_libraries/models.py:480
+msgid ""
+"The usage key string of the resource serving the content of this launch."
+msgstr "Рядок ключа використання ресурсу, що надає контент для цього запуску."
+
+#: openedx/core/djangoapps/content_libraries/models.py:486
+msgid ""
+"The LTI platform unique identifier of this resource, also known as the "
+"\"resource link id\"."
+msgstr ""
+"Унікальний ідентифікатор цього ресурсу на платформі LTI, також відомий як "
+"\"resource link id\"."
+
+#: openedx/core/djangoapps/content_libraries/models.py:493
+msgid "The LTI platform descriptive title for this resource."
+msgstr "Описова назва цього ресурсу на платформі LTI."
+
+#: openedx/core/djangoapps/content_libraries/models.py:499
+msgid "If AGS was enabled during launch, this should hold the lineitem ID."
+msgstr ""
+"Якщо під час запуску було ввімкнено AGS, тут має зберігатися ідентифікатор "
+"lineitem."
+
+#: openedx/core/djangoapps/content_libraries/rest_api/libraries.py:340
+msgid "We could not find a user with that email address."
+msgstr "Не вдалося знайти користувача з такою електронною адресою."
+
+#: openedx/core/djangoapps/content_libraries/rest_api/libraries.py:344
+msgid "This user already has access to this library."
+msgstr "Цей користувач уже має доступ до цієї бібліотеки."
+
+#: openedx/core/djangoapps/content_staging/models.py:43
+msgid "Staged Content"
+msgstr "Підготовлений контент"
+
+#: openedx/core/djangoapps/content_staging/models.py:55
+msgid ""
+"\n"
+"            What type of content is staged. Only OLX content is supported, and\n"
+"            this field must be the same as the root tag of the OLX.\n"
+"            e.g. \"video\" if a video is staged, or \"vertical\" for a unit.\n"
+"        "
+msgstr ""
+"\n"
+"            Тип підготовленого контенту. Підтримується лише контент OLX, і це поле має збігатися з кореневим тегом OLX, наприклад \"video\", якщо підготовлено відео, або \"vertical\" для блока.\n"
+"        "
+
+#: openedx/core/djangoapps/content_staging/models.py:72
+msgid "Content tags applied to these blocks"
+msgstr "Теги контенту, застосовані до цих блоків"
+
+#: openedx/core/djangoapps/content_staging/models.py:116
+msgid "Original usage key/ID of the thing that is in the clipboard."
+msgstr "Початковий ключ використання/ідентифікатор елемента в буфері обміну."
+
+#: openedx/core/djangoapps/content_tagging/models/base.py:24
+msgid "owner"
+msgstr "власник"
+
+#: openedx/core/djangoapps/content_tagging/models/base.py:33
+msgid ""
+"Organization that is related to this taxonomy.If None, then this taxonomy is"
+" related to all organizations."
+msgstr ""
+"Організація, пов'язана з цією таксономією. Якщо значення None, таксономія "
+"пов'язана з усіма організаціями."
+
+#: openedx/core/djangoapps/course_groups/constants.py:12
+msgid "Use this group configuration to control access to content."
+msgstr ""
+"Використовуйте цю конфігурацію груп для керування доступом до контенту."
+
+#: openedx/core/djangoapps/course_live/models.py:21
+msgid "If disabled, the LTI in the associated course will be disabled."
+msgstr "Якщо вимкнено, LTI у пов'язаному курсі буде вимкнено."
+
+#: openedx/core/djangoapps/course_live/models.py:28
+msgid "The LTI configuration data for this course/provider."
+msgstr "Дані конфігурації LTI для цього курсу/провайдера."
+
+#: openedx/core/djangoapps/course_live/models.py:33
+#: openedx/core/djangoapps/programs/models.py:57
+msgid "LTI provider"
+msgstr "Провайдер LTI"
+
+#: openedx/core/djangoapps/course_live/models.py:34
+#: openedx/core/djangoapps/programs/models.py:58
+msgid "The LTI provider's id"
+msgstr "Ідентифікатор провайдера LTI"
+
+#: openedx/core/djangoapps/course_live/models.py:38
+msgid "True, if LTI credential are provided by Org globally"
+msgstr "True, якщо облікові дані LTI надаються організацією глобально"
+
+#: openedx/core/djangoapps/discussions/models.py:126
+#, python-brace-format
+msgid ""
+"{provider} requires that LTI advanced sharing be enabled for your course, as"
+" this provider uses email address and username to personalize the "
+"experience. Please contact {support_contact} to enable this feature."
+msgstr ""
+"{provider} вимагає, щоб для вашого курсу було ввімкнено розширений обмін "
+"даними LTI, оскільки цей провайдер використовує електронну адресу та ім'я "
+"користувача для персоналізації. Зверніться до {support_contact}, щоб "
+"увімкнути цю функцію."
+
+#: openedx/core/djangoapps/discussions/models.py:134
+msgid "technical support"
+msgstr "служби технічної підтримки"
+
+#: openedx/core/djangoapps/discussions/models.py:334
+#, python-brace-format
+msgid "Comma-separated list of providers to allow, eg: {choices}"
+msgstr "Список дозволених провайдерів через кому, наприклад: {choices}"
+
+#: openedx/core/djangoapps/discussions/models.py:342
+msgid "Allow List"
+msgstr "Список дозволених"
+
+#: openedx/core/djangoapps/discussions/models.py:353
+#, python-brace-format
+msgid "Comma-separated list of providers to deny, eg: {choices}"
+msgstr "Список заборонених провайдерів через кому, наприклад: {choices}"
+
+#: openedx/core/djangoapps/discussions/models.py:361
+msgid "Deny List"
+msgstr "Список заборонених"
+
+#. Translators: A key specifying a course, library, program,
+#. website, or some other collection of content where learning
+#. happens.
+#: openedx/core/djangoapps/discussions/models.py:423
+#: openedx/core/djangoapps/discussions/models.py:570
+msgid "Learning Context Key"
+msgstr "Ключ навчального контексту"
+
+#: openedx/core/djangoapps/discussions/models.py:427
+msgid ""
+"If disabled, the discussions in the associated learning context/course will "
+"be disabled."
+msgstr ""
+"Якщо вимкнено, обговорення в пов'язаному навчальному контексті/курсі буде "
+"вимкнено."
+
+#: openedx/core/djangoapps/discussions/models.py:434
+msgid ""
+"The Posting availability in discussions whether it will be enabled, "
+"scheduled or indefinitely disabled."
+msgstr ""
+"Доступність публікації в обговореннях: увімкнено, за розкладом або вимкнено "
+"безстроково."
+
+#: openedx/core/djangoapps/discussions/models.py:442
+msgid "The LTI configuration data for this context/provider."
+msgstr "Дані конфігурації LTI для цього контексту/провайдера."
+
+#: openedx/core/djangoapps/discussions/models.py:447
+msgid ""
+"If enabled, discussion topics will be created for each non-graded unit in "
+"the course. A UI for discussions will show up with each unit."
+msgstr ""
+"Якщо ввімкнено, для кожного неоцінюваного блока курсу буде створено тему "
+"обговорення. Інтерфейс обговорень відображатиметься в кожному блоці."
+
+#: openedx/core/djangoapps/discussions/models.py:453
+msgid ""
+"If enabled, discussion topics will be created for graded units as well."
+msgstr ""
+"Якщо ввімкнено, теми обговорення буде створено також для оцінюваних блоків."
+
+#: openedx/core/djangoapps/discussions/models.py:457
+msgid ""
+"If enabled, discussions will need to be manually enabled for each unit."
+msgstr ""
+"Якщо ввімкнено, обговорення потрібно буде вмикати вручну для кожного блока."
+
+#: openedx/core/djangoapps/discussions/models.py:462
+msgid "The plugin configuration data for this context/provider."
+msgstr "Дані конфігурації плагіна для цього контексту/провайдера."
+
+#: openedx/core/djangoapps/discussions/models.py:467
+msgid "Discussion provider"
+msgstr "Провайдер обговорень"
+
+#: openedx/core/djangoapps/discussions/models.py:468
+msgid "The discussion tool/provider's id"
+msgstr "Ідентифікатор інструменту/провайдера обговорень"
+
+#: openedx/core/djangoapps/discussions/models.py:571
+msgid "Context key for context in which this discussion topic exists."
+msgstr "Ключ контексту, у якому існує ця тема обговорення."
+
+#: openedx/core/djangoapps/discussions/models.py:578
+msgid ""
+"Usage key for in-context discussion topic. Set to null for course-level "
+"topics."
+msgstr ""
+"Ключ використання для теми обговорення в контексті. Для тем рівня курсу "
+"встановіть null."
+
+#: openedx/core/djangoapps/discussions/models.py:582
+msgid "Title for discussion topic."
+msgstr "Назва теми обговорення."
+
+#: openedx/core/djangoapps/discussions/models.py:589
+msgid "Group for divided discussions."
+msgstr "Група для розділених обговорень."
+
+#: openedx/core/djangoapps/discussions/models.py:593
+msgid "Provider id for discussion provider."
+msgstr "Ідентифікатор провайдера обговорень."
+
+#: openedx/core/djangoapps/discussions/models.py:598
+msgid ""
+"Discussion context ID in external forum provider. e.g. commentable_id for "
+"cs_comments_service."
+msgstr ""
+"Ідентифікатор контексту обговорення у зовнішньому форумі, наприклад "
+"commentable_id для cs_comments_service."
+
+#: openedx/core/djangoapps/discussions/models.py:602
+msgid "Whether this topic should be shown in-context in the course."
+msgstr "Чи показувати цю тему в контексті курсу."
+
+#: openedx/core/djangoapps/discussions/models.py:606
+msgid "Ordering of this topic in its learning context"
+msgstr "Порядок цієї теми в навчальному контексті"
+
+#: openedx/core/djangoapps/discussions/models.py:610
+msgid "Additional context for this topic, such as its section, and subsection"
+msgstr "Додатковий контекст для цієї теми, наприклад її розділ і підрозділ"
+
+#: openedx/core/djangoapps/notifications/views.py:184
+msgid "Notifications marked as seen."
+msgstr "Сповіщення позначено як переглянуті."
+
+#: openedx/core/djangoapps/notifications/views.py:237
+msgid "Invalid app_name or notification_id."
+msgstr "Недійсне значення app_name або notification_id."
+
+#: openedx/core/djangoapps/oauth_dispatch/models.py:88
+msgid ""
+"Comma-separated list of filters that this application will be allowed to "
+"request."
+msgstr "Список фільтрів через кому, які цей застосунок може запитувати."
+
+#: openedx/core/djangoapps/programs/models.py:45
+msgid "If disabled, the LTI in the associated program will be disabled."
+msgstr "Якщо вимкнено, LTI у пов'язаній програмі буде вимкнено."
+
+#: openedx/core/djangoapps/programs/models.py:52
+msgid "The LTI configuration data for this program/provider."
+msgstr "Дані конфігурації LTI для цієї програми/провайдера."
+
+#: openedx/core/djangoapps/user_api/models.py:444
+msgid ""
+"Comma separated file that have username and user_email of the users that "
+"needs to be retired"
+msgstr ""
+"Файл зі значеннями через кому, що містить username та user_email "
+"користувачів, облікові записи яких потрібно видалити"
+
+#: openedx/core/djangoapps/video_config/transcripts_utils.py:213
+#, python-brace-format
+msgid "Can't get transcript link from Youtube for {youtube_id}."
+msgstr "Не вдалося отримати посилання на субтитри з YouTube для {youtube_id}."
+
+#: openedx/core/djangoapps/video_pipeline/models.py:33
+msgid "Oauth client name of VEM service."
+msgstr "Ім'я OAuth-клієнта служби VEM."
+
+#: openedx/core/djangoapps/video_pipeline/models.py:38
+msgid "video encode manager API URL."
+msgstr "URL-адреса API менеджера кодування відео."
+
+#: openedx/core/djangoapps/video_pipeline/models.py:46
+msgid "Username created for VEM Integration, e.g. vem_service_user."
+msgstr ""
+"Ім'я користувача, створене для інтеграції з VEM, наприклад vem_service_user."
+
+#: openedx/core/lib/teams_config.py:387
+msgid "Partition for segmenting users by team-set"
+msgstr "Розподіл для сегментації користувачів за наборами команд"
+
+#: openedx/features/content_type_gating/models.py:30
+#: openedx/features/course_duration_limits/models.py:39
+msgid ""
+"If the configuration is Enabled, then all enrollments created after this "
+"date and time (user local time) will be affected."
+msgstr ""
+"Якщо конфігурацію ввімкнено, це вплине на всі записи на курси, створені "
+"після цієї дати й часу (за місцевим часом користувача)."
+
+#: openedx/features/discounts/admin.py:22
+msgid ""
+"These define the context to disable lms-controlled discounts on. If no "
+"values are set, then the configuration applies globally. If a single value "
+"is set, then the configuration applies to all courses within that context. "
+"At most one value can be set at a time.<br>If multiple contexts apply to a "
+"course (for example, if configuration is specified for the course "
+"specifically, and for the org that the course is in, then the more specific "
+"context overrides the more general context."
+msgstr ""
+"Визначають контекст, у якому вимикаються знижки, керовані LMS. Якщо значення"
+" не задано, конфігурація застосовується глобально. Якщо задано одне "
+"значення, конфігурація застосовується до всіх курсів у цьому контексті. "
+"Одночасно можна задати не більше одного значення.<br>Якщо до курсу "
+"застосовується кілька контекстів (наприклад, конфігурацію задано і для "
+"самого курсу, і для організації, до якої він належить), то конкретніший "
+"контекст має пріоритет над загальнішим."
+
+#: openedx/features/discounts/admin.py:54
+msgid ""
+"These define the context to configure the percentage for the first purchase "
+"discount.If multiple contexts apply to a course (for example, if "
+"configuration is specified for the course specifically, and for the org that"
+" the course is in, then the more specific context overrides the more general"
+" context."
+msgstr ""
+"Визначають контекст, для якого налаштовується відсоток знижки на першу "
+"покупку. Якщо до курсу застосовується кілька контекстів (наприклад, "
+"конфігурацію задано і для самого курсу, і для організації, до якої він "
+"належить), то конкретніший контекст має пріоритет над загальнішим."
+
+#: openedx/features/enterprise_support/admin/forms.py:14
+msgid ""
+"CSV file should have 3 columns having names lms_user_id, course_id, "
+"opportunity_id"
+msgstr ""
+"Файл CSV має містити 3 стовпці з назвами lms_user_id, course_id, "
+"opportunity_id"
+
+#: openedx/features/enterprise_support/admin/views.py:66
+#, python-brace-format
+msgid ""
+"Enrollment attributes were not updated for records at following line numbers"
+" in csv because no enrollment found for these records: {error_line_numbers}"
+msgstr ""
+"Атрибути запису на курс не оновлено для записів у таких рядках CSV, оскільки"
+" для них не знайдено запису на курс: {error_line_numbers}"
+
+#: openedx/features/enterprise_support/templates/enterprise_support/admin/enrollment_attributes_override.html:17
+msgid "Enterprise Course Enrollments"
+msgstr "Корпоративні записи на курси"
+
+#: openedx/features/enterprise_support/templates/enterprise_support/admin/enrollment_attributes_override.html:18
+msgid "Override Enrollment Attributes"
+msgstr "Перевизначити атрибути запису на курс"
+
+#: openedx/features/enterprise_support/templates/enterprise_support/admin/enrollment_attributes_override.html:25
+msgid "Upload CSV to override enrollment attributes for learners"
+msgstr ""
+"Завантажте CSV, щоб перевизначити атрибути запису на курс для студентів"
+
+#: xmodule/capa_block.py:207
+msgid "Grading Method"
+msgstr "Метод оцінювання"
+
+#: xmodule/capa_block.py:209
+msgid ""
+"Define the grading method for this problem. By default, it's the score of "
+"the last submission made by the student."
+msgstr ""
+"Визначте метод оцінювання для цієї задачі. Типово враховується бал за "
+"останню відповідь студента."
+
+#: xmodule/capa_block.py:215 xmodule/capa_block.py:505
+msgid "Last Score"
+msgstr "Останній бал"
+
+#: xmodule/capa_block.py:216 xmodule/capa_block.py:506
+msgid "First Score"
+msgstr "Перший бал"
+
+#: xmodule/capa_block.py:247
+msgid "Attempted or Past Due"
+msgstr "Після спроби або після кінцевого терміну"
+
+#: xmodule/capa_block.py:255
+msgid "After All Attempts or Correct"
+msgstr "Після всіх спроб або правильної відповіді"
+
+#: xmodule/capa_block.py:304
+msgid "List of correctness maps for each attempt"
+msgstr "Список карт правильності для кожної спроби"
+
+#: xmodule/capa_block.py:308
+msgid "List of student answers for each attempt"
+msgstr "Список відповідей студента для кожної спроби"
+
+#: xmodule/capa_block.py:314
+msgid "List of scores for each attempt"
+msgstr "Список балів для кожної спроби"
+
+#: xmodule/capa_block.py:354
+msgid ""
+"Indicates if the problem was edited using the Markdown editor in the "
+"Authoring MFE."
+msgstr ""
+"Указує, чи редагувалася задача за допомогою редактора Markdown в Authoring "
+"MFE."
+
+#: xmodule/conditional_block.py:101
+msgid ""
+"The component location IDs of all source components that are used to "
+"determine whether a learner is shown the content of this conditional block. "
+"Copy the component location ID of a component from its Settings dialog in "
+"Studio."
+msgstr ""
+"Ідентифікатори розташування всіх компонентів-джерел, за якими визначається, "
+"чи бачитиме студент вміст цього умовного блока. Скопіюйте ідентифікатор "
+"розташування компонента з його діалогу налаштувань у Studio."
+
+#: xmodule/conditional_block.py:109
+msgid ""
+"The attribute of the source components that determines whether a learner is "
+"shown the content of this conditional block."
+msgstr ""
+"Атрибут компонентів-джерел, який визначає, чи бачитиме студент вміст цього "
+"умовного блока."
+
+#: xmodule/conditional_block.py:119
+msgid ""
+"The value that the conditional attribute of the source components must match"
+" before a learner is shown the content of this conditional block."
+msgstr ""
+"Значення, якому має відповідати умовний атрибут компонентів-джерел, щоб "
+"студент побачив вміст цього умовного блока."
+
+#: xmodule/conditional_block.py:127
+#, python-brace-format
+msgid ""
+"The message that is shown to learners when not all conditions are met to "
+"show the content of this conditional block. Include {link} in the text of "
+"your message to give learners a direct link to required units. For example, "
+"'You must complete {link} before you can access this unit'."
+msgstr ""
+"Повідомлення, яке бачать студенти, якщо не виконано всіх умов для показу "
+"вмісту цього умовного блока. Додайте {link} у текст повідомлення, щоб дати "
+"студентам пряме посилання на потрібні блоки. Наприклад: 'Щоб отримати доступ"
+" до цього блока, потрібно завершити {link}'."
+
+#: xmodule/course_block.py:366
+msgid "Start time when this block is visible"
+msgstr "Час початку, з якого цей блок видимий"
+
+#: xmodule/course_block.py:456
+msgid "Discussions Plugin Settings"
+msgstr "Налаштування плагінів обговорень"
+
+#: xmodule/course_block.py:458
+msgid "Settings for discussions plugins."
+msgstr "Налаштування для плагінів обговорень."
+
+#: xmodule/course_block.py:481
+msgid ""
+"Enter true or false. If true, the course appears in the list of new courses,"
+" and a New! badge temporarily appears next to the course image."
+msgstr ""
+"Введіть true або false. Якщо true, курс з'явиться у списку нових курсів, а "
+"біля зображення курсу тимчасово відображатиметься значок «Новий!»."
+
+#: xmodule/course_block.py:495
+#, python-brace-format
+msgid ""
+"Enter the unique identifier for your course's video files provided by "
+"{platform_name}."
+msgstr ""
+"Введіть унікальний ідентифікатор відеофайлів вашого курсу, наданий "
+"{platform_name}."
+
+#. Translators: Custom Courses for edX (CCX) is an edX feature for re-using
+#. course content. CCX Coach is
+#. a role created by a course Instructor to enable a person (the "Coach") to
+#. manage the custom course for
+#. his students.
+#: xmodule/course_block.py:540
+#, python-brace-format
+msgid ""
+"Allow course instructors to assign CCX Coach roles, and allow coaches to "
+"manage Custom Courses on {platform_name}. When false, Custom Courses cannot "
+"be created, but existing Custom Courses will be preserved."
+msgstr ""
+"Дозволити викладачам курсу призначати ролі CCX Тьютора, а тьюторам — "
+"керувати користувацькими курсами на {platform_name}. Якщо false, створювати "
+"користувацькі курси буде неможливо, але наявні буде збережено."
+
+#: xmodule/course_block.py:610
+msgid ""
+"This field, together with certificate_available_date will determine when a "
+"user can see their certificate for the course"
+msgstr ""
+"Це поле разом із certificate_available_date визначає, коли користувач зможе "
+"побачити свій сертифікат курсу"
+
+#: xmodule/course_block.py:763
+msgid ""
+"Enter true or false. If true, students can view the course wiki even if "
+"they're not enrolled in the course."
+msgstr ""
+"Введіть true або false. Якщо true, студенти зможуть переглядати вікі курсу, "
+"навіть якщо не записані на нього."
+
+#: xmodule/course_block.py:839
+msgid "Content block identifier (location) of entrance exam."
+msgstr "Ідентифікатор блока контенту (розташування) вступного іспиту."
+
+#: xmodule/course_block.py:865
+msgid ""
+"Configure team sets, limit team sizes, and set visibility settings using "
+"JSON. See <a target=\"&#95;blank\" "
+"href=\"https://docs.openedx.org/en/latest/educators/references/advanced_features/teams_configuration_options.html>teams"
+" configuration documentation</a> for help and examples."
+msgstr ""
+"Налаштуйте набори команд, обмежте розмір команд і задайте параметри "
+"видимості за допомогою JSON. Довідку та приклади див. у <a "
+"target=\"&#95;blank\" "
+"href=\"https://docs.openedx.org/en/latest/educators/references/advanced_features/teams_configuration_options.html>документації"
+" з налаштування команд</a>."
+
+#: xmodule/course_block.py:1003
+msgid "Video Sharing Options"
+msgstr "Параметри поширення відео"
+
+#: xmodule/course_block.py:1005
+msgid ""
+"Specify the video sharing options for the course. This can be set to one of "
+"three values: 'all-on', 'all-off' and 'per-video'. with 'per-video' as the "
+"default."
+msgstr ""
+"Укажіть параметри поширення відео для курсу. Можливі три значення: 'all-on',"
+" 'all-off' і 'per-video'; типове значення — 'per-video'."
+
+#: xmodule/course_block.py:1019
+msgid "Force Flexible Grading for Peer ORAs"
+msgstr "Примусове гнучке оцінювання для взаємооцінюваних ORA"
+
+#: xmodule/course_block.py:1020
+msgid ""
+"Setting this flag will force on the flexible grading option for all peer-"
+"graded ORAs in this course."
+msgstr ""
+"Цей прапорець примусово вмикає гнучке оцінювання для всіх ORA зі "
+"взаємооцінюванням у цьому курсі."
+
+#: xmodule/course_block.py:1066
+msgid "Course-wide Custom JS"
+msgstr "Користувацький JS для всього курсу"
+
+#: xmodule/course_block.py:1067
+msgid ""
+"Enter Javascript resource URLs you want to be loaded globally throughout the"
+" course pages."
+msgstr ""
+"Введіть URL-адреси ресурсів JavaScript, які потрібно завантажувати на всіх "
+"сторінках курсу."
+
+#: xmodule/course_block.py:1072
+msgid "Course-wide Custom CSS"
+msgstr "Користувацький CSS для всього курсу"
+
+#: xmodule/course_block.py:1073
+msgid ""
+"Enter CSS resource URLs you want to be loaded globally throughout the course"
+" pages."
+msgstr ""
+"Введіть URL-адреси ресурсів CSS, які потрібно завантажувати на всіх "
+"сторінках курсу."
+
+#: xmodule/hidden_block.py:38
+#, python-brace-format
+msgid ""
+"ERROR: \"{block_type}\" is an unknown component type. This component will be"
+" hidden in LMS."
+msgstr ""
+"ПОМИЛКА: \"{block_type}\" — невідомий тип компонента. Цей компонент буде "
+"приховано в LMS."
+
+#: xmodule/html_block.py:64 xmodule/html_block.py:404
+#: xmodule/html_block.py:466
+msgid "Html contents to display for this block"
+msgstr "HTML-вміст для показу в цьому блоці"
+
+#: xmodule/item_bank_block.py:69
+msgid ""
+"Enter the number of components to display to each student. Set it to -1 to "
+"display all components."
+msgstr ""
+"Введіть кількість компонентів, які бачитиме кожен студент. Установіть -1, "
+"щоб показувати всі компоненти."
+
+#: xmodule/item_bank_block.py:82
+msgid ""
+"Determines whether a 'Reset Problems' button is shown, so users may reset "
+"their answers and reshuffle selected items."
+msgstr ""
+"Визначає, чи показувати кнопку «Скинути задачі», щоб користувачі могли "
+"скинути свої відповіді й перемішати вибрані елементи."
+
+#: xmodule/item_bank_block.py:480
+#, python-brace-format
+msgid ""
+"The problem bank has been configured to show {count} problems. Please "
+"specify a positive number of problems, or specify -1 to show all problems."
+msgstr ""
+"Банк задач налаштовано на показ {count} задач. Укажіть додатну кількість "
+"задач або -1, щоб показувати всі задачі."
+
+#: xmodule/item_bank_block.py:484 xmodule/item_bank_block.py:496
+msgid "Edit the problem bank configuration."
+msgstr "Змініть налаштування банку задач."
+
+#: xmodule/item_bank_block.py:492
+#, python-brace-format
+msgid ""
+"The problem bank has been configured to show {count} problems, but only "
+"{actual} have been selected."
+msgstr ""
+"Банк задач налаштовано на показ {count} задач, але вибрано лише {actual}."
+
+#: xmodule/library_content_block.py:247
+msgid "Source content library has not been specified."
+msgstr "Бібліотеку контенту-джерело не вказано."
+
+#: xmodule/library_content_block.py:251
+msgid "Content libraries are not available in the current runtime."
+msgstr "Бібліотеки контенту недоступні в поточному середовищі виконання."
+
+#: xmodule/library_content_block.py:254
+#, python-brace-format
+msgid "Source content library does not exist: {source_library_id}"
+msgstr "Бібліотека контенту-джерело не існує: {source_library_id}"
+
+#: xmodule/library_content_block.py:467
+#, python-brace-format
+msgid "There are no problems in the specified library of type {capa_type}."
+msgstr "У вказаній бібліотеці немає задач типу {capa_type}."
+
+#: xmodule/library_content_block.py:481
+#, python-brace-format
+msgid "The specified library is configured to fetch {count} problem, "
+msgid_plural "The specified library is configured to fetch {count} problems, "
+msgstr[0] "Вказану бібліотеку налаштовано на вибір {count} задачі, "
+msgstr[1] "Вказану бібліотеку налаштовано на вибір {count} задач, "
+msgstr[2] "Вказану бібліотеку налаштовано на вибір {count} задач, "
+msgstr[3] "Вказану бібліотеку налаштовано на вибір {count} задачі, "
+
+#: xmodule/library_content_block.py:486
+#, python-brace-format
+msgid "but there is only {actual} matching problem."
+msgid_plural "but there are only {actual} matching problems."
+msgstr[0] "але є лише {actual} відповідна задача."
+msgstr[1] "але є лише {actual} відповідні задачі."
+msgstr[2] "але є лише {actual} відповідних задач."
+msgstr[3] "але є лише {actual} відповідної задачі."
+
+#: xmodule/lti_block.py:142
+#, python-brace-format
+msgid ""
+"Enter the LTI ID for the external LTI provider.  This value must be the same"
+" LTI ID that you entered in the LTI Passports setting on the Advanced "
+"Settings page.{break_tag}See {docs_anchor_open}the edX LTI "
+"documentation{anchor_close} for more details on this setting."
+msgstr ""
+"Введіть LTI ID зовнішнього провайдера LTI. Це значення має збігатися з LTI "
+"ID, який ви вказали в налаштуванні «Реєстраційні дані LTI» на сторінці "
+"розширених налаштувань.{break_tag}Докладніше про це налаштування див. у "
+"{docs_anchor_open}документації edX LTI{anchor_close}."
+
+#: xmodule/lti_block.py:157
+#, python-brace-format
+msgid ""
+"Enter the URL of the external tool that this component launches. This "
+"setting is only used when Hide External Tool is set to False.{break_tag}See "
+"{docs_anchor_open}the edX LTI documentation{anchor_close} for more details "
+"on this setting."
+msgstr ""
+"Введіть URL-адресу зовнішнього інструменту, який запускає цей компонент. Це "
+"налаштування використовується, лише якщо для «Приховати зовнішній додаток» "
+"установлено False.{break_tag}Докладніше про це налаштування див. у "
+"{docs_anchor_open}документації edX LTI{anchor_close}."
+
+#: xmodule/lti_block.py:170
+#, python-brace-format
+msgid ""
+"Add the key/value pair for any custom parameters, such as the page your "
+"e-book should open to or the background color for this "
+"component.{break_tag}See {docs_anchor_open}the edX LTI "
+"documentation{anchor_close} for more details on this setting."
+msgstr ""
+"Додайте пари ключ/значення для користувацьких параметрів, наприклад "
+"сторінку, з якої має відкриватися електронна книга, або колір фону цього "
+"компонента.{break_tag}Докладніше про це налаштування див. у "
+"{docs_anchor_open}документації edX LTI{anchor_close}."
+
+#: xmodule/modulestore/inheritance.py:52 xmodule/seq_block.py:82
+msgid "Number of Relative Weeks Due By"
+msgstr "Кількість тижнів до кінцевого терміну (відносно)"
+
+#: xmodule/modulestore/inheritance.py:53 xmodule/seq_block.py:83
+msgid ""
+"Enter the number of weeks the problems are due by relative to the learner's "
+"enrollment date"
+msgstr ""
+"Введіть кількість тижнів від дати запису студента на курс, протягом яких "
+"потрібно здати задачі"
+
+#. Translators: DO NOT translate the words in quotes here, they are
+#. specific words for the acceptable values.
+#: xmodule/modulestore/inheritance.py:92
+msgid ""
+"Specify when the Show Answer button appears for each problem. Valid values "
+"are \"always\", \"answered\", \"attempted\", \"closed\", \"finished\", "
+"\"past_due\", \"correct_or_past_due\", \"after_all_attempts\", "
+"\"after_all_attempts_or_correct\", \"attempted_no_past_due\", and \"never\"."
+msgstr ""
+"Укажіть, коли для кожної задачі з'являється кнопка «Показати відповідь». "
+"Допустимі значення: \"always\", \"answered\", \"attempted\", \"closed\", "
+"\"finished\", \"past_due\", \"correct_or_past_due\", \"after_all_attempts\","
+" \"after_all_attempts_or_correct\", \"attempted_no_past_due\" і \"never\"."
+
+#: xmodule/modulestore/inheritance.py:224
+msgid "Tag this block as part of an Entrance Exam section"
+msgstr "Позначити цей блок як частину розділу вступного іспиту"
+
+#: xmodule/modulestore/inheritance.py:225
+msgid ""
+"Enter true or false. If true, answer submissions for problem blocks will be "
+"considered in the Entrance Exam scoring/gating algorithm."
+msgstr ""
+"Введіть true або false. Якщо true, відповіді на задачі враховуватимуться в "
+"алгоритмі оцінювання/доступу вступного іспиту."
+
+#: xmodule/modulestore/inheritance.py:243
+msgid "Hide from Table of Contents"
+msgstr "Приховати зі змісту"
+
+#: xmodule/modulestore/inheritance.py:244
+msgid ""
+"Enter true or false. If true, this block will be hidden from the Table of "
+"Contents."
+msgstr "Введіть true або false. Якщо true, цей блок буде приховано зі змісту."
+
+#: xmodule/modulestore/xml_importer.py:82
+msgid "Error while reading {}. Check file for XML errors."
+msgstr "Помилка під час читання {}. Перевірте файл на наявність помилок XML."
+
+#: xmodule/modulestore/xml_importer.py:94
+msgid "Failed to import block: {} at location: {}"
+msgstr "Не вдалося імпортувати блок: {} у розташуванні: {}"
+
+#: xmodule/seq_block.py:99
+msgid ""
+"Tag this course block as an Entrance Exam. Note, you must enable Entrance "
+"Exams for this course setting to take effect."
+msgstr ""
+"Позначити цей блок курсу як вступний іспит. Зверніть увагу: щоб це "
+"налаштування набуло чинності, для курсу потрібно ввімкнути вступні іспити."
+
+#: xmodule/seq_block.py:196
+msgid "Is Onboarding Exam"
+msgstr "Ознайомчий іспит"
+
+#: xmodule/seq_block.py:198
+msgid "This setting indicates whether this exam is an onboarding exam."
+msgstr "Це налаштування вказує, чи є цей іспит ознайомчим (onboarding)."
+
+#: xmodule/split_test_block.py:109
+msgid "Which child block students in a particular group_id should see"
+msgstr "Який дочірній блок мають бачити студенти з певним group_id"
+
+#: xmodule/templates/item_bank/author_view.html:8
+#: xmodule/templates/item_bank/author_view.html:18
+#, python-format
+msgid ""
+"\n"
+"                Learners will see the selected component:\n"
+"                "
+msgid_plural ""
+"\n"
+"                Learners will see all of the %(num_selected)s selected components, in random order:\n"
+"                "
+msgstr[0] ""
+"\n"
+"                Студенти побачать %(num_selected)s вибраний компонент у випадковому порядку:\n"
+"                "
+msgstr[1] ""
+"\n"
+"                Студенти побачать усі %(num_selected)s вибрані компоненти у випадковому порядку:\n"
+"                "
+msgstr[2] ""
+"\n"
+"                Студенти побачать усі %(num_selected)s вибраних компонентів у випадковому порядку:\n"
+"                "
+msgstr[3] ""
+"\n"
+"                Студенти побачать усі %(num_selected)s вибраного компонента у випадковому порядку:\n"
+"                "
+
+#: xmodule/templates/item_bank/author_view.html:32
+#, python-brace-format
+msgid ""
+"Press {link_start}View{link_end} to preview, sync/update, and/or remove the "
+"selected components."
+msgstr ""
+"Натисніть {link_start}Переглянути{link_end}, щоб переглянути, "
+"синхронізувати/оновити та/або видалити вибрані компоненти."
+
+#: xmodule/templates/item_bank/author_view.html:38
+#, python-brace-format
+msgid ""
+"Press {link_start}Edit{link_end} to configure how many will be shown and "
+"other settings."
+msgstr ""
+"Натисніть {link_start}Редагувати{link_end}, щоб налаштувати кількість "
+"показуваних компонентів та інші параметри."
+
+#: xmodule/templates/item_bank/author_view.html:44
+msgid "You have not selected any components yet."
+msgstr "Ви ще не вибрали жодного компонента."
+
+#: xmodule/templates/item_bank/author_view_add.html:11
+#, python-brace-format
+msgid ""
+"{button_start}Add components{button_end} from a content library to this "
+"problem bank."
+msgstr ""
+"{button_start}Додайте компоненти{button_end} з бібліотеки контенту до цього "
+"банку задач."
+
+#: xmodule/vertical_block.py:45
+msgid "Enable in-context discussions for the Unit"
+msgstr "Увімкнути обговорення в контексті блока"
+
+#: xmodule/vertical_block.py:46
+msgid "Add discussion for the Unit."
+msgstr "Додати обговорення для блока."
+
+#: xmodule/video_block/video_block.py:538
+#, python-brace-format
+msgid "There is no transcript file associated with the {lang} language."
+msgid_plural ""
+"There are no transcript files associated with the {lang} languages."
+msgstr[0] "Немає файлу субтитрів для мови {lang}."
+msgstr[1] "Немає файлів субтитрів для мов {lang}."
+msgstr[2] "Немає файлів субтитрів для мов {lang}."
+msgstr[3] "Немає файлів субтитрів для мов {lang}."
+
+#: xmodule/video_block/video_xfields.py:208
+msgid "Specify whether the video can be accessed publicly by learners."
+msgstr "Укажіть, чи можуть студенти отримувати публічний доступ до відео."
+
+#: xmodule/video_block/video_xfields.py:216
+msgid "Add a specific thumbnail for learners to see before playing the video."
+msgstr "Додайте мініатюру, яку студенти бачитимуть перед відтворенням відео."
+
+#: xmodule/video_block/video_xfields.py:217
+msgid "Thumbnail"
+msgstr "Мініатюра"
