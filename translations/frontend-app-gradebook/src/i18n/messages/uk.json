@@ -76,5 +76,7 @@
   "gradebook.GradesView.EditModal.Overrides.dateHeader": "Дата",
   "gradebook.GradesView.EditModal.Overrides.graderHeader": "Оцінювач",
   "gradebook.GradesView.EditModal.Overrides.reasonHeader": "Причина",
+  "gradebook.GradesView.EditModal.Overrides.adjustedGradeOutOfRange": "Скоригована оцінка має бути числом від 0 до {possibleGrade}",
+  "gradebook.GradesView.EditModal.Overrides.adjustedGradeInvalid": "Скоригована оцінка має бути числом не менше 0",
   "error.notfound.message": "Сторінка, яку ви шукали, не знайдена. Будь ласка, перевірте URL-адресу та спробуйте ще раз."
 }
