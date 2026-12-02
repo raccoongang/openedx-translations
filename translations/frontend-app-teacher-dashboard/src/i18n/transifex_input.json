@@ -28,6 +28,7 @@
   "copyCourseCommon.select.label.subject": "Select subject",
   "copyCourseCommon.select.label.courseName": "Course name",
   "copyCourseCommon.button.done": "Done",
+  "copyCourseCommon.select.noOptions": "No options",
   "profosvitaCopyMasterCourseComponent.radio.label.copyProfosvitaCourse": "Copy Profosvita course",
   "profosvitaCopyMasterCourseComponent.select.label.profession": "Select profession/qualification",
   "profosvitaCopyMasterCourseComponent.radio.label.copyVsoCourse": "Copy VSO course",

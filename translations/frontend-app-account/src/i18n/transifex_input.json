@@ -356,6 +356,7 @@
   "teacherSchoolSection.help.locality": "Please enter the region first.",
   "teacherSchoolSection.help.school": "Please enter the locality first.",
   "teacherSchoolSection.loading": "Loading...",
+  "teacherSchoolSection.noOptions": "No options",
   "teacherSchoolSection.button.save": "Save",
   "teacherSchoolSection.successMessage": "Your changes have been saved.",
   "teacherSchoolSection.errorMessage": "Could not save. Please try again.",

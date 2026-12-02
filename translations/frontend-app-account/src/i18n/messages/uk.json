@@ -356,6 +356,7 @@
   "teacherSchoolSection.help.locality": "Спочатку введіть область.",
   "teacherSchoolSection.help.school": "Спочатку введіть населений пункт.",
   "teacherSchoolSection.loading": "Завантаження...",
+  "teacherSchoolSection.noOptions": "Немає варіантів",
   "teacherSchoolSection.button.save": "Зберегти",
   "teacherSchoolSection.successMessage": "Ваші зміни були збережені.",
   "teacherSchoolSection.errorMessage": "Не вдалося зберегти. Спробуйте ще раз.",

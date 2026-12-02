@@ -190,6 +190,8 @@
   "roleFields.label.classroomLetter": "Буква класу",
   "roleFields.instruction.selectSchool": "Виберіть заклад у якому ви навчаєтеся/викладаєте",
   "roleFields.message.loading": "Завантаження...",
+  "roleFields.message.noOptions": "Немає варіантів",
+  "fieldRenderer.select.noOptions": "Немає варіантів",
   "roleFields.option.student": "Учень / учениця",
   "roleFields.option.instructor": "Учитель / учителька",
   "roleFields.option.auditor": "Слухач / слухачка",

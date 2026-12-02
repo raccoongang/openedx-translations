@@ -10890,6 +10890,9 @@ msgstr "Цей контент доступний лише для тих, хто 
 msgid "The about me field must be at most {BIO_MAX_LENGTH} characters long."
 msgstr "Поле \"Про мене\" має містити не більше {BIO_MAX_LENGTH} символів."
 
+msgid "The about me field must be at most 300 characters long."
+msgstr "Поле \"Біографічні дані\" має містити не більше 300 символів."
+
 #: openedx/core/lib/api/view_utils.py:161
 msgid "This value is invalid."
 msgstr "Це неприпустиме значення."
@@ -27822,6 +27825,18 @@ msgstr "Містить персональні дані"
 
 msgid "Violates community guidelines"
 msgstr "Порушує правила спільноти"
+
+msgid "Post violates honour code or academic integrity"
+msgstr "Повідомлення порушує кодекс честі або академічну доброчесність"
+
+msgid "Post should be read-only"
+msgstr "Повідомлення має бути лише для читання"
+
+msgid "Post is a duplicate"
+msgstr "Повідомлення є дублікатом"
+
+msgid "Post is off-topic"
+msgstr "Повідомлення не стосується теми"
 
 msgid "Maximum 128 characters."
 msgstr "Не більше 128 символів."
