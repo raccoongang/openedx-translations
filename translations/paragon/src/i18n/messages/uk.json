@@ -33,6 +33,8 @@
   "pgn.FormAutosuggest.iconButtonClosed": "Закрийте меню параметрів",
   "pgn.FormAutosuggest.iconButtonOpened": "Відкрийте меню параметрів",
   "pgn.ProductTour.Checkpoint.bottom-position-text": "Нижня частина кроку {step}",
+  "pgn.ProductTour.Checkpoint.page-index-text": "{step} з {totalSteps}",
   "pgn.ProductTour.Checkpoint.top-position-text": "Верхня частина кроку {step}",
+  "pgn.ProductTour.checkpointHeader.close": "Закрити тур",
   "pgn.Toast.closeLabel": "Закрити"
 }

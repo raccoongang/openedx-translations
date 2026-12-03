@@ -135,6 +135,7 @@
   "copyCourseCommon.select.label.subject": "Оберіть предмет",
   "copyCourseCommon.select.label.courseName": "Назва курсу",
   "copyCourseCommon.button.done": "Готово",
+  "copyCourseCommon.select.noOptions": "Немає варіантів",
   "profosvitaCopyMasterCourseComponent.radio.label.copyProfosvitaCourse": "Скопіювати курс Профосвіти",
   "profosvitaCopyMasterCourseComponent.select.label.profession": "Оберіть професію/кваліфікацію",
   "profosvitaCopyMasterCourseComponent.radio.label.copyVsoCourse": "Скопіювати курс ВШО",
