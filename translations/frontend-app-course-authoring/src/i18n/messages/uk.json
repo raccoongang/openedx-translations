@@ -47,7 +47,7 @@
   "launchChecklistDoneLoadingLabel": "Дані Контрольного Списку запуску завантажено",
   "bestPracticesChecklistLoadingLabel": "Дані Переліку Передових Практик завантажуються",
   "bestPracticesChecklistDoneLoadingLabel": "Дані Переліку Передових Практик завантажено",
-  "course-authoring.course-outline.headingTitle": "Зміст курсу",
+  "course-authoring.course-outline.headingTitle": "Структура курсу",
   "course-authoring.course-outline.subTitle": "Контент",
   "course-authoring.course-outline.reindex.alert.success.title": "Індекс курсу",
   "course-authoring.course-outline.reindex.alert.success.description": "Курс успішно переіндексовано.",
