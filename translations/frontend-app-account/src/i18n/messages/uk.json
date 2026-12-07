@@ -338,6 +338,8 @@
   "publisherField.label.newPrefix": "Нове:",
   "publisherField.message.enterMoreChars": "Будь ласка, введіть {count} або більше {count, plural, one {літеру} few {літери} many {літер} other {літер}}",
   "publisherField.message.searching": "Пошук...",
+  "publisherField.message.searchRateLimited": "Пошук тимчасово недоступний. Спробуйте за хвилину.",
+  "publisherField.message.searchFailed": "Не вдалося виконати пошук. Спробуйте пізніше.",
   "becomePublisherDialog.title": "Стати представником видавництва",
   "becomePublisherDialog.error.unexpected": "Виникла неочікувана помилка. Будь ласка, спробуйте пізніше або зверніться до технічної підтримки.",
   "becomePublisherDialog.instruction": "Вкажіть назву видавництва та контактний номер телефону",
