@@ -338,6 +338,8 @@
   "publisherField.label.newPrefix": "New:",
   "publisherField.message.enterMoreChars": "Please enter {count} or more {count, plural, one {letter} other {letters}}",
   "publisherField.message.searching": "Searching...",
+  "publisherField.message.searchRateLimited": "Search is temporarily unavailable. Please try again in a minute.",
+  "publisherField.message.searchFailed": "Search failed. Please try again later.",
   "becomePublisherDialog.title": "Become a Publisher Representative",
   "becomePublisherDialog.error.unexpected": "An unexpected error occurred. Please try again later or contact technical support.",
   "becomePublisherDialog.instruction": "Enter the name of the publisher and contact phone number",
