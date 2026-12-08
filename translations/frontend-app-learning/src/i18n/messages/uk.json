@@ -526,5 +526,7 @@
   "learning.completeSection.success.continue": "Продовжити",
   "learning.completeSection.success.resultsText": "Щоб переглянути результат{lineBreak}перейдіть на сторінку \"Прогрес\"",
   "learning.completeSection.success.results": "Переглянути результати",
+  "learning.progress.gradesRecalculation.heading": "Ваші оцінки оновлюються",
+  "learning.progress.gradesRecalculation.body": "Нещодавно ми оновили платформу, і зараз оцінки перераховуються. Деякі оцінки на цій сторінці можуть бути неактуальними. Вам не потрібно нічого робити: ваші результати збережено, і після завершення перерахунку тут з'являться правильні оцінки.",
   "courseCelebration.recommendations.formatting.list_join": "{style, select, punctuation {, } conjunction { {sp}і } other { }}"
 }
