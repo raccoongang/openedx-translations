@@ -847,6 +847,7 @@
   "course-authoring.create-or-rerun-course.required.error": "Required field.",
   "course-authoring.create-or-rerun-course.disallowed-chars.error": "Please do not use any spaces or special characters in this field.",
   "course-authoring.create-or-rerun-course.no-space.error": "Please do not use any spaces in this field.",
+  "course-authoring.create-or-rerun-course.display-name.max-length.error": "The course name cannot be longer than {maxLength} characters.",
   "course-authoring.create-or-rerun-course.error.already-exists.labelledBy": "alert-already-exists-title",
   "course-authoring.create-or-rerun-course.error.already-exists.aria.describedBy": "alert-confirmation-description",
   "course-authoring.schedule.schedule-section.alt-text": "Calendar for datepicker input",
