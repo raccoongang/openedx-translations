@@ -1,0 +1,61 @@
+# Fail when a message the RG Studio build shows has no Ukrainian translation, or a broken one.
+
+name: Check Ukrainian messages
+
+on:
+  pull_request:
+    paths:
+      - 'translations/frontend-app-course-authoring/**'
+      - 'translations/frontend-component-header/**'
+      - 'translations/frontend-component-footer/**'
+      - 'translations/paragon/**'
+      - 'scripts/check_ukrainian_messages.py'
+      - '.github/workflows/check-ukrainian-messages.yml'
+  # The authoring ids can grow without a change here.
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+env:
+  # The authoring ref the Studio image builds (tutor-deployment TUTOR_RG_MFE_AUTHORING_VERSION).
+  AUTHORING_REF: release/teak-rg.5
+
+jobs:
+  check-ukrainian-messages:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: clone the authoring frontend
+        uses: actions/checkout@v4
+        with:
+          repository: raccoongang/frontend-app-authoring
+          ref: ${{ env.AUTHORING_REF }}
+          path: authoring
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: extract the authoring messages
+        run: |
+          npm install --no-save --prefix "$RUNNER_TEMP/formatjs" @formatjs/cli@6.6.4
+          cd authoring
+          "$RUNNER_TEMP/formatjs/node_modules/.bin/formatjs" extract \
+            --ignore 'src/**/*.json' --ignore 'src/**/*.d.ts' \
+            --out-file "$RUNNER_TEMP/authoring-messages.json" -- 'src/**/*.{js,jsx,ts,tsx}'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: check the Ukrainian catalogues
+        run: |
+          T=translations
+          python scripts/check_ukrainian_messages.py \
+            --check "$RUNNER_TEMP/authoring-messages.json" $T/frontend-app-course-authoring/src/i18n/messages/uk.json \
+            --check $T/frontend-component-header/src/i18n/transifex_input.json $T/frontend-component-header/src/i18n/messages/uk.json \
+            --check $T/frontend-component-footer/src/i18n/transifex_input.json $T/frontend-component-footer/src/i18n/messages/uk.json \
+            --check $T/paragon/src/i18n/transifex_input.json $T/paragon/src/i18n/messages/uk.json

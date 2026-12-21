@@ -1504,7 +1504,7 @@
   "course-authoring..files-and-videos.sort-and-filter.modal.sortByOldestButton.label": "Найстаріші",
   "course-authoring..files-and-videos.sort-and-filter.modal.sortBySizeAscendingButton.label": "Розмір файлу (від малого до великого)",
   "course-authoring..files-and-videos.sort-and-filter.modal.applyySortButton.label": "Прийняти",
-  "course-authoring.videos-page.table.transcriptColumn.message": "",
+  "course-authoring.videos-page.table.transcriptColumn.message": "{message}",
   "course-authoriong.video-uploads.file-info.transcript.error.fileSizeError": "Розмір файлу транскрипції перевищує максимально допустимий. Спробуйте ще раз.",
   "course-authoriong.video-uploads.file-info.transcript.deleteTranscript": "Видалити",
   "course-authoriong.video-uploads.file-info.transcript.replaceTranscript": "Замінити",
@@ -2761,5 +2761,6 @@
   "course-authoring.files-and-videos.table.view.list.tooltip": "Список",
   "course-authoring.files-and-videos.table.view.list.alt": "Список",
   "course-authoring.files-and-videos.table.search": "Пошук: {column}",
-  "authoring.problemeditor.settings.defaultValueLabel": "{value} (за замовчуванням)"
+  "authoring.problemeditor.settings.defaultValueLabel": "{value} (за замовчуванням)",
+  "course-authoring.schedule.alert.schedule-locked": "Дати цього запуску курсу задає навчальна група в Omnis. Змініть їх у групі."
 }

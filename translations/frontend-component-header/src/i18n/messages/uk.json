@@ -40,5 +40,6 @@
   "header.cookie.banner.aria.label.text": "Повідомлення про використання файлів cookie на {siteName}.",
   "header.cookie.banner.privacy.policy.text": "edX та її учасники використовують файли cookie та інші технології відстеження для підвищення продуктивності, аналітики й маркетингу. Користуючись цим вебсайтом, ви погоджуєтеся з таким використанням. Докладніше про ці технології читайте в {privacyPolicyLink}.",
   "header.cookie.banner.privacy.policy.link.text": "Політиці конфіденційності",
-  "header.label.search.nav": "Пошук контенту"
+  "header.label.search.nav": "Пошук контенту",
+  "header.menu.aria-label": "Параметри користувача"
 }
