@@ -2860,9 +2860,9 @@ msgid ""
 "able to log back into your account until you have activated it."
 msgstr ""
 "Ви майже з нами! Скористайтеся посиланням, щоб активувати свій обліковий "
-"запис та отримати доступ до цікавих та якісних курсів від  "
-"%(platform_name)s. Зауважте, що ви не зможете ввійти до свого облікового "
-"запису, доки ви його не активуєте."
+"запис та отримати доступ до цікавих та якісних курсів від %(platform_name)s. "
+"Зауважте, що ви не зможете увійти до свого облікового запису, доки ви його не"
+" активуєте."
 
 #: common/templates/student/edx_ace/accountactivation/email/body.html:33
 msgid "Activate your account"
@@ -2893,8 +2893,8 @@ msgid ""
 "attempted to create an account on %(platform_name)s using this email "
 "address."
 msgstr ""
-"Цей лист було автоматично відправлено з %(lms_url)s, тому що хтось спробував"
-" створити обліковий запис на %(platform_name)s використовуючи цю електронну "
+"Цей лист було автоматично відправлено з %(lms_url)s, тому що хтось спробував "
+"створити обліковий запис на %(platform_name)s, використовуючи цю електронну "
 "адресу."
 
 #: common/templates/student/edx_ace/accountactivation/email/body.txt:2
@@ -2904,10 +2904,10 @@ msgid ""
 "engaging, high-quality %(platform_name)s courses. Note that you will not be "
 "able to log back into your account until you have activated it."
 msgstr ""
-"Майже готово! Використовуйте посилання нижче для активації вашого облікового"
-" запису, щоб отримати доступ до цікавих, високоякісних курсів "
-"%(platform_name)s . Зауважте, ви не зможете знову увійти до свого облікового"
-" запису до його активації."
+"Майже готово! Використовуйте посилання нижче для активації вашого облікового "
+"запису, щоб отримати доступ до цікавих, високоякісних курсів "
+"%(platform_name)s. Зауважте, ви не зможете знову увійти до свого облікового "
+"запису до його активації."
 
 #: common/templates/student/edx_ace/accountactivation/email/body.txt:8
 #, python-format
@@ -2921,7 +2921,7 @@ msgstr ""
 #: common/templates/student/edx_ace/accountactivation/email/subject.txt:3
 #, python-format
 msgid "Action Required: Activate your %(platform_name)s account"
-msgstr "Необхідна дія: Активуйте свій обліковий запис на %(platform_name)s "
+msgstr "Необхідна дія: Активуйте свій обліковий запис на %(platform_name)s"
 
 #: common/templates/student/edx_ace/accountrecovery/email/body.html:10
 #: common/templates/student/edx_ace/accountrecovery/email/body.html:39
@@ -2935,8 +2935,8 @@ msgid ""
 "You're receiving this e-mail because you requested to create a password for "
 "your user account at %(platform_name)s."
 msgstr ""
-"Ви отримуєте це повідомлення електронної пошти, оскільки ви надали запит "
-"створити пароль для аккаунту користувача на%(platform_name)s."
+"Ви отримуєте це повідомлення електронної пошти, оскільки ви надіслали запит "
+"на створення пароля для облікового запису на %(platform_name)s."
 
 #: common/templates/student/edx_ace/accountrecovery/email/body.html:21
 #: common/templates/student/edx_ace/accountrecovery/email/body.txt:4
@@ -2945,7 +2945,7 @@ msgid ""
 "We've restored access to your %(platform_name)s account using the recovery "
 "email you provided at registration."
 msgstr ""
-"Ми відновили доступ до вашого %(platform_name)s облікового запису за "
+"Ми відновили доступ до вашого облікового запису %(platform_name)s за "
 "допомогою електронної пошти для відновлення, наданої під час реєстрації."
 
 #: common/templates/student/edx_ace/accountrecovery/email/body.html:28
@@ -2956,8 +2956,8 @@ msgid ""
 "%(platform_name)s with this email (%(email)s) and your new password."
 msgstr ""
 "Після того, як ви створили пароль [нижче], ви зможете увійти в систему "
-"%(platform_name)s за допомогою цього електронного листа (%(email)s) і вашого"
-" нового пароля."
+"%(platform_name)s за допомогою цієї електронної адреси (%(email)s) і нового "
+"пароля."
 
 #: common/templates/student/edx_ace/accountrecovery/email/body.html:34
 #: common/templates/student/edx_ace/accountrecovery/email/body.txt:8
@@ -2967,8 +2967,8 @@ msgid ""
 "If you didn't request this change, you can disregard this email - we have "
 "not yet reset your password."
 msgstr ""
-"Якщо ви не подавали заявку на зміну пароля, ви можете не звертати уваги на "
-"це повідомлення - ваш пароль ще не був змінений."
+"Якщо ви не подавали заявку на зміну пароля, не звертайте уваги на це "
+"повідомлення: ваш пароль не змінено."
 
 #: common/templates/student/edx_ace/accountrecovery/email/body.txt:12
 #: openedx/core/djangoapps/user_authn/templates/user_authn/edx_ace/passwordreset/email/body.txt:15
@@ -2988,7 +2988,7 @@ msgstr "Пароль створено на %(platform_name)s"
 
 #: common/templates/student/edx_ace/emailchange/email/body.html:10
 msgid "Email Change"
-msgstr "Зміна Електронної Пошти "
+msgstr "Зміна Електронної Пошти"
 
 #: common/templates/student/edx_ace/emailchange/email/body.html:14
 #: common/templates/student/edx_ace/emailchange/email/body.txt:2
@@ -2998,13 +2998,13 @@ msgid ""
 "%(platform_name)s account from %(old_email)s to %(new_email)s. If this is "
 "correct, please confirm your new e-mail address by visiting:"
 msgstr ""
-"Ми отримали запит на зміну електронної пошти, пов’язаної з "
-"вашим%(platform_name)s аккаунтом з %(old_email)sна%(new_email)s. Якщо це "
-"правильно, підтвердіть нову адресу електронної пошти, відвідавши:"
+"Ми отримали запит на зміну електронної адреси, пов’язаної з вашим обліковим "
+"записом %(platform_name)s, з %(old_email)s на %(new_email)s. Якщо все "
+"правильно, підтвердьте нову електронну адресу за посиланням:"
 
 #: common/templates/student/edx_ace/emailchange/email/body.html:20
 msgid "Confirm Email Change"
-msgstr "Підтвердіть Зміну Електронної Пошти"
+msgstr "Підтвердити Зміну Електронної Пошти"
 
 #: common/templates/student/edx_ace/emailchange/email/body.html:26
 #: common/templates/student/edx_ace/emailchange/email/body.txt:6
@@ -3014,15 +3014,15 @@ msgid ""
 " any more email from us. Please do not reply to this e-mail; if you require "
 "assistance, check the help section of the %(platform_name)s web site."
 msgstr ""
-"Якщо ви не робили цей запит, вам не потрібно нічого робити; ви більше не "
-"будете отримувати електронні листи від нас. Будь ласка, не відповідайте на "
-"цей лист; якщо вам потрібна допомога, перевірте розділ довідки веб-"
-"сайту%(platform_name)s."
+"Якщо ви не надсилали цього запиту, нічого робити не потрібно: ви більше не "
+"отримуватимете від нас листів. Будь ласка, не відповідайте на цей лист. Якщо"
+" вам потрібна допомога, перегляньте розділ довідки на вебсайті "
+"%(platform_name)s."
 
 #: common/templates/student/edx_ace/emailchange/email/subject.txt:3
 #, python-format
 msgid "Request to change %(platform_name)s account e-mail"
-msgstr "Запит на зміну%(platform_name)s електронної пошти аккаунту"
+msgstr "Запит на зміну електронної пошти облікового запису %(platform_name)s"
 
 #: common/templates/student/edx_ace/emailchangeconfirmation/email/body.html:11
 #: common/templates/student/edx_ace/emailchangeconfirmation/email/subject.txt:3
@@ -3039,9 +3039,10 @@ msgid ""
 "this request, please contact us immediately. Contact information is listed "
 "at:"
 msgstr ""
-"Це підтверджує, що ви змінили електронну пошту, пов'язану%(platform_name)s з"
-" %(old_email)sдо%(new_email)s. Якщо ви не зробили цього запиту, негайно "
-"зв'яжіться з нами. Контактна інформація вказана за адресою:"
+"Підтверджуємо, що ви змінили електронну адресу, пов’язану з "
+"%(platform_name)s, з %(old_email)s на %(new_email)s. Якщо ви не надсилали "
+"цього запиту, негайно зв’яжіться з нами. Контактна інформація вказана за "
+"адресою:"
 
 #: common/templates/student/edx_ace/emailchangeconfirmation/email/body.html:25
 #: common/templates/student/edx_ace/emailchangeconfirmation/email/body.txt:6
@@ -3050,8 +3051,8 @@ msgid ""
 "We keep a log of old e-mails, so if this request was unintentional, we can "
 "investigate."
 msgstr ""
-"У нас зберігається реєстр старих електронних повідомлень, тому якщо цей "
-"запит був зроблений ненавмисно, ми можемо розглянути цю проблему."
+"Ми зберігаємо історію старих електронних адрес, тому якщо цей запит був "
+"ненавмисним, ми зможемо розібратися."
 
 #: common/templates/student/edx_ace/proctoringrequirements/email/body.html:12
 #, python-format
@@ -3061,7 +3062,7 @@ msgid ""
 "                "
 msgstr ""
 "\n"
-"Вимоги щодо моніторингу здачі екзаменів курсу %(course_name)s\n"
+"Вимоги до контрольованих іспитів курсу «%(course_name)s»\n"
 " "
 
 #: common/templates/student/edx_ace/proctoringrequirements/email/body.html:20
@@ -3072,7 +3073,7 @@ msgid ""
 "                "
 msgstr ""
 "\n"
-"Вітаємо %(full_name)s ,\n"
+"Вітаємо, %(full_name)s,\n"
 " "
 
 #: common/templates/student/edx_ace/proctoringrequirements/email/body.html:29
@@ -3083,8 +3084,7 @@ msgid ""
 "                "
 msgstr ""
 "\n"
-"                    Ви записані на %(course_name)s, що розміщений на "
-"%(platform_name)s. Цей курс містить контрольовані іспити.\n"
+"                    Ви записані на курс «%(course_name)s», розміщений на %(platform_name)s. Цей курс містить контрольовані іспити.\n"
 "                "
 
 #: common/templates/student/edx_ace/proctoringrequirements/email/body.html:38
@@ -3157,8 +3157,8 @@ msgid ""
 "You are enrolled in %(course_name)s at %(platform_name)s. This course "
 "contains proctored exams."
 msgstr ""
-"Вас зареєстровано на %(course_name)s, що розміщений на %(platform_name)s. "
-"Цей курс містить контрольовані іспити."
+"Вас зареєстровано на курс «%(course_name)s», розміщений на %(platform_name)s."
+" Цей курс містить контрольовані іспити."
 
 #: common/templates/student/edx_ace/proctoringrequirements/email/body.txt:5
 #, python-format
@@ -3194,13 +3194,13 @@ msgstr ""
 msgid ""
 "This email was automatically sent from %(platform_name)s to %(full_name)s."
 msgstr ""
-"Це повідомлення електронної пошти було автоматично надіслано "
-"з%(platform_name)s до %(full_name)s."
+"Це повідомлення електронної пошти було автоматично надіслано з "
+"%(platform_name)s до %(full_name)s."
 
 #: common/templates/student/edx_ace/proctoringrequirements/email/subject.txt:3
 #, python-format
 msgid "Proctoring requirements for %(course_name)s"
-msgstr "Вимоги до проведення контрольованих іспитів для %(course_name)s"
+msgstr "Вимоги до проведення контрольованих іспитів курсу «%(course_name)s»"
 
 #: common/templates/student/edx_ace/recoveryemailcreate/email/body.html:10
 msgid "Create Recovery Email"
@@ -3210,8 +3210,7 @@ msgstr "Створіть електронну адресу для відновл
 #: common/templates/student/edx_ace/recoveryemailcreate/email/body.txt:2
 #, python-format
 msgid "You've registered this recovery email address for %(platform_name)s."
-msgstr ""
-"Ви зареєстрували цю електронну адресу для відновлення%(platform_name)s"
+msgstr "Ви зареєстрували цю електронну адресу для відновлення %(platform_name)s"
 
 #: common/templates/student/edx_ace/recoveryemailcreate/email/body.html:18
 #: common/templates/student/edx_ace/recoveryemailcreate/email/body.txt:4
@@ -3234,7 +3233,7 @@ msgstr "Підтвердити електронну адресу."
 #: common/templates/student/edx_ace/recoveryemailcreate/email/subject.txt:3
 #, python-format
 msgid "Confirm your recovery email for %(platform_name)s"
-msgstr "Підтвердьте свою електронну адресу для відновлення%(platform_name)s"
+msgstr "Підтвердьте свою електронну адресу для відновлення %(platform_name)s"
 
 #: lms/djangoapps/badges/events/course_complete.py:43
 #, python-brace-format
@@ -6787,7 +6786,7 @@ msgid ""
 "          "
 msgstr ""
 "\n"
-"           Це повідомлення електронної пошти було автоматично надіслано з%(platform_name)s.\n"
+"           Це повідомлення електронної пошти було автоматично надіслано з %(platform_name)s.\n"
 "         "
 
 #: lms/templates/bulk_email/edx_ace/bulkemail/email/body.html:24
@@ -6823,8 +6822,8 @@ msgstr "скасувати підписку"
 #, python-format
 msgid "This email was automatically sent from %(platform_name)s."
 msgstr ""
-"Це повідомлення електронної пошти було автоматично надіслано "
-"з%(platform_name)s ."
+"Це повідомлення електронної пошти було автоматично надіслано з "
+"%(platform_name)s."
 
 #: lms/templates/bulk_email/edx_ace/bulkemail/email/body.txt:8
 #, python-format
@@ -6847,7 +6846,7 @@ msgstr ""
 #: lms/templates/bulk_email/edx_ace/bulkemail/email/body.txt:10
 #, python-format
 msgid "To unsubscribe click here %(unsubscribe_link)s"
-msgstr "Щоб скусувати підписку, натисніть тут %(unsubscribe_link)s"
+msgstr "Щоб скасувати підписку, натисніть тут %(unsubscribe_link)s"
 
 #: lms/templates/instructor/edx_ace/accountcreationandenrollment/email/body.html:12
 #: lms/templates/instructor/edx_ace/accountcreationandenrollment/email/body.txt:1
@@ -6910,7 +6909,7 @@ msgstr "Ви можете отримати доступ до свого курс
 #: lms/templates/instructor/edx_ace/enrollenrolled/push/title.txt:3
 #, python-format
 msgid "You have been enrolled in %(course_name)s"
-msgstr "Ви були зареєстровані у %(course_name)s"
+msgstr "Вас зараховано на курс «%(course_name)s»"
 
 #: lms/templates/instructor/edx_ace/addbetatester/email/body.html:12
 #, python-format
@@ -6920,27 +6919,25 @@ msgid ""
 "                "
 msgstr ""
 "\n"
-"Вас запросили стати бета-тестером для %(course_name)s в%(site_name)s"
+"Вас запрошено стати бета-тестером курсу «%(course_name)s» на %(site_name)s"
 
 #: lms/templates/instructor/edx_ace/addbetatester/email/body.html:20
 msgid "The invitation has been sent by a member of the course staff."
-msgstr "Запрошення надіслано учасником курсу персонала."
+msgstr "Запрошення надіслав викладач курсу."
 
 #: lms/templates/instructor/edx_ace/addbetatester/email/body.html:28
 msgid "To start accessing course materials, please visit:"
-msgstr "Щоб розпочати доступ до матеріалів курсу, відвідайте:"
+msgstr "Щоб отримати доступ до матеріалів курсу, перейдіть за посиланням:"
 
 #: lms/templates/instructor/edx_ace/addbetatester/email/body.html:37
 #: lms/templates/instructor/edx_ace/addbetatester/email/body.html:49
 msgid "To enroll in this course and begin the beta test:"
-msgstr ""
-"Щоб зареєструватися в цьому курсі та розпочати бета-тестування, виконайте "
-"вказані нижче дії:"
+msgstr "Щоб зареєструватися на цей курс і розпочати бета-тестування:"
 
 #: lms/templates/instructor/edx_ace/addbetatester/email/body.html:42
 #, python-format
 msgid "Visit %(course_name)s"
-msgstr "Відвідати %(course_name)s"
+msgstr "Перейти до курсу «%(course_name)s»"
 
 #: lms/templates/instructor/edx_ace/addbetatester/email/body.html:54
 #, python-format
@@ -6948,7 +6945,7 @@ msgid ""
 "Visit %(site_name)s\n"
 "                "
 msgstr ""
-"Відвідати %(site_name)s\n"
+"Перейти на %(site_name)s\n"
 "                "
 
 #: lms/templates/instructor/edx_ace/addbetatester/email/body.html:63
@@ -6963,7 +6960,7 @@ msgstr ""
 msgid ""
 "This email was automatically sent from %(site_name)s to %(email_address)s"
 msgstr ""
-"Це повідомлення автоматично надіслано від %(site_name)sдо%(email_address)s"
+"Повідомлення автоматично надіслано від %(site_name)s до %(email_address)s."
 
 #: lms/templates/instructor/edx_ace/addbetatester/email/body.txt:1
 #: lms/templates/instructor/edx_ace/enrolledunenroll/email/body.txt:1
@@ -6971,7 +6968,7 @@ msgstr ""
 #: lms/templates/instructor/edx_ace/removebetatester/email/body.txt:1
 #, python-format
 msgid "Dear %(full_name)s"
-msgstr "Шановний %(full_name)s"
+msgstr "Шановний(а) %(full_name)s"
 
 #: lms/templates/instructor/edx_ace/addbetatester/email/body.txt:3
 #, python-format
@@ -6979,35 +6976,36 @@ msgid ""
 "You have been invited to be a beta tester for %(course_name)s at "
 "%(site_name)s by a member of the course staff."
 msgstr ""
-"Вам запропонували стати бета-тестером для %(course_name)sв "
-"%(site_name)sспівробітниками курсу персоналу."
+"Викладач запрошує вас стати бета-тестером курсу «%(course_name)s» на "
+"%(site_name)s."
 
 #: lms/templates/instructor/edx_ace/addbetatester/email/body.txt:5
 #: lms/templates/instructor/edx_ace/enrollenrolled/email/body.txt:5
 #, python-format
 msgid "To start accessing course materials, please visit %(course_url)s"
 msgstr ""
-"Щоб розпочати доступ до навчальних матеріалів, відвідайте%(course_url)s"
+"Щоб отримати доступ до матеріалів курсу, перейдіть за посиланням: "
+"%(course_url)s"
 
 #: lms/templates/instructor/edx_ace/addbetatester/email/body.txt:7
 #, python-format
 msgid ""
 "Visit %(course_about_url)s to enroll in this course and begin the beta test."
 msgstr ""
-"Відвідайте %(course_about_url)s, щоб зареєструватися в цьому курсі і почати "
+"Відвідайте %(course_about_url)s, щоб зареєструватися на цей курс і розпочати "
 "бета-тестування."
 
 #: lms/templates/instructor/edx_ace/addbetatester/email/body.txt:9
 #, python-format
 msgid "Visit %(site_name)s to enroll in this course and begin the beta test."
 msgstr ""
-"Відвідайте %(site_name)s, щоб зареєструватися в цьому курсі і почати бета-"
+"Відвідайте %(site_name)s, щоб зареєструватися на цей курс і розпочати бета-"
 "тестування."
 
 #: lms/templates/instructor/edx_ace/addbetatester/email/subject.txt:3
 #, python-format
 msgid "You have been invited to a beta test for %(course_name)s"
-msgstr "Вас було запрошено на бета-тестування для %(course_name)s"
+msgstr "Вас запрошено до бета-тестування курсу «%(course_name)s»"
 
 #: lms/templates/instructor/edx_ace/addbetatester/push/body.txt:3
 #: lms/templates/instructor/edx_ace/enrolledunenroll/push/body.txt:3
@@ -7036,7 +7034,7 @@ msgstr ""
 #: lms/templates/instructor/edx_ace/allowedenroll/email/body.html:12
 #, python-format
 msgid "You have been invited to %(course_name)s"
-msgstr "Вас було запрошено до%(course_name)s"
+msgstr "Вас запрошено на курс «%(course_name)s»"
 
 #: lms/templates/instructor/edx_ace/allowedenroll/email/body.html:19
 #: lms/templates/instructor/edx_ace/allowedenroll/email/body.txt:3
@@ -7045,8 +7043,8 @@ msgid ""
 "You have been invited to join %(course_name)s at %(site_name)s by a member "
 "of the course staff."
 msgstr ""
-"Вас було запрошено приэднатися до%(course_name)s у %(site_name)s учасниками "
-"курса персоналу."
+"Викладач запрошує вас приєднатися до курсу «%(course_name)s» на "
+"%(site_name)s."
 
 #: lms/templates/instructor/edx_ace/allowedenroll/email/body.html:28
 msgid "To access this course click on the button below and login:"
@@ -7055,7 +7053,7 @@ msgstr ""
 
 #: lms/templates/instructor/edx_ace/allowedenroll/email/body.html:37
 msgid "To access this course visit it and register:"
-msgstr "Щоб отримати доступ до цього курсу, увійдіть та зареэструйтеся:"
+msgstr "Щоб отримати доступ до цього курсу, увійдіть та зареєструйтеся:"
 
 #: lms/templates/instructor/edx_ace/allowedenroll/email/body.html:47
 #, python-format
@@ -7064,11 +7062,11 @@ msgid ""
 "sure to use %(email_address)s in the Email field:"
 msgstr ""
 "Будь ласка, завершіть реєстрацію та заповніть реєстраційну форму, "
-"переконуючись у використанні %(email_address)s в полі Email:"
+"використавши %(email_address)s у полі Email:"
 
 #: lms/templates/instructor/edx_ace/allowedenroll/email/body.html:52
 msgid "Finish Your Registration"
-msgstr "Завершіть вашу Реєстрацію"
+msgstr "Завершити Реєстрацію"
 
 #: lms/templates/instructor/edx_ace/allowedenroll/email/body.html:59
 #: lms/templates/instructor/edx_ace/allowedenroll/email/body.txt:9
@@ -7077,31 +7075,32 @@ msgid ""
 "Once you have registered and activated your account, you will see "
 "%(course_name)s listed on your dashboard."
 msgstr ""
-"Після реєстрації та активації вашого аккаунту ви побачите пререлік "
-"%(course_name)s  на панелі інструментів"
+"Після реєстрації та активації облікового запису ви побачите курс "
+"«%(course_name)s» у розділі «Мої курси»."
 
 #: lms/templates/instructor/edx_ace/allowedenroll/email/body.html:63
 msgid ""
 "Once you have registered and activated your account, you will be able to "
 "access this course:"
 msgstr ""
-"Після реєстрації та активації вашого аккаунту ви зможете отримати доступ до "
-"цього курсу:"
+"Після реєстрації та активації облікового запису ви зможете отримати доступ "
+"до цього курсу:"
 
 #: lms/templates/instructor/edx_ace/allowedenroll/email/body.html:69
 #: lms/templates/instructor/edx_ace/allowedenroll/email/body.txt:11
 #, python-format
 msgid "You can then enroll in %(course_name)s."
-msgstr "Пізніше можна зареєструватися в%(course_name)s."
+msgstr "Після цього ви зможете зареєструватися на курс «%(course_name)s»."
 
 #: lms/templates/instructor/edx_ace/allowedenroll/email/body.txt:1
 msgid "Dear student,"
-msgstr "Шановний студент,"
+msgstr "Шановний(а) студент(ка),"
 
 #: lms/templates/instructor/edx_ace/allowedenroll/email/body.txt:4
 #, python-format
 msgid "To access this course visit %(course_url)s and login."
-msgstr "Для доступу до цього курсу відвідайте %(course_url)sта увійдіть."
+msgstr ""
+"Щоб отримати доступ до цього курсу, відвідайте %(course_url)s та увійдіть."
 
 #: lms/templates/instructor/edx_ace/allowedenroll/email/body.txt:6
 #, python-format
@@ -7109,8 +7108,8 @@ msgid ""
 "To access this course visit %(course_about_url)s and register for this "
 "course."
 msgstr ""
-"Щоб отримати доступ до цього курсу, відвідайте %(course_about_url)sта "
-"зареєструйтеся для цього курсу."
+"Щоб отримати доступ до цього курсу, відвідайте %(course_about_url)s та "
+"зареєструйтеся."
 
 #: lms/templates/instructor/edx_ace/allowedenroll/email/body.txt:8
 #, python-format
@@ -7119,9 +7118,8 @@ msgid ""
 "the registration form making sure to use %(email_address)s in the Email "
 "field."
 msgstr ""
-"Щоб завершити реєстрацію, будь ласка, відвідайте%(registration_url)s та "
-"заповніть реєстраційну форму, переконавшись у використанні "
-"%(email_address)sв полі Email."
+"Щоб завершити реєстрацію, відвідайте %(registration_url)s та заповніть "
+"реєстраційну форму, використавши %(email_address)s у полі Email."
 
 #: lms/templates/instructor/edx_ace/allowedenroll/email/body.txt:10
 #, python-format
@@ -7129,13 +7127,13 @@ msgid ""
 "Once you have registered and activated your account, visit "
 "%(course_about_url)s to join this course."
 msgstr ""
-"Після реєстрації та активації вашого аккаунту, "
-"відвідайте%(course_about_url)s цей курс."
+"Після реєстрації та активації облікового запису відвідайте "
+"%(course_about_url)s, щоб приєднатися до цього курсу."
 
 #: lms/templates/instructor/edx_ace/allowedenroll/email/subject.txt:3
 #, python-format
 msgid "You have been invited to register for %(course_name)s"
-msgstr "Вас запросили зареєструватися для %(course_name)s"
+msgstr "Вас запрошено зареєструватися на курс «%(course_name)s»"
 
 #: lms/templates/instructor/edx_ace/allowedenroll/push/body.txt:3
 #, python-format
@@ -7172,7 +7170,7 @@ msgstr ""
 
 #: lms/templates/instructor/edx_ace/allowedunenroll/email/body.txt:1
 msgid "Dear Student,"
-msgstr "Шановний студент,"
+msgstr "Шановний(а) студент(ка),"
 
 #: lms/templates/instructor/edx_ace/allowedunenroll/push/body.txt:3
 #, python-format
@@ -7237,7 +7235,7 @@ msgid ""
 "                "
 msgstr ""
 "\n"
-"Вас було запрошено у%(course_name)s"
+"Вас зараховано на курс «%(course_name)s»"
 
 #: lms/templates/instructor/edx_ace/enrollenrolled/email/body.html:21
 #: lms/templates/instructor/edx_ace/enrollenrolled/email/body.txt:3
@@ -7247,13 +7245,12 @@ msgid ""
 "the course staff. This course will now appear on your %(site_name)s "
 "dashboard."
 msgstr ""
-"Ви були зареєстровані в одному %(course_name)sз %(site_name)sспівробітниками"
-"  курсу. Цей курс тепер відображатиметься на вашій %(site_name)s "
-"інформаційній панелі."
+"Викладач зарахував вас на курс «%(course_name)s» на %(site_name)s. Курс тепер"
+" відображатиметься у розділі «Мої курси»."
 
 #: lms/templates/instructor/edx_ace/enrollenrolled/email/body.html:27
 msgid "Access the Course Materials Now"
-msgstr "Доступ до Матеріалів Курсу Наразі"
+msgstr "Перейти до Матеріалів Курсу"
 
 #: lms/templates/instructor/edx_ace/enrollenrolled/push/body.txt:4
 #, python-format
@@ -7265,8 +7262,7 @@ msgstr ""
 #, python-format
 msgid ""
 "You have been removed as a beta tester for %(course_name)s at %(site_name)s"
-msgstr ""
-"Ви були видалені як бета-тестер для для %(course_name)s на %(site_name)s"
+msgstr "Вас вилучено з бета-тестерів курсу «%(course_name)s» на %(site_name)s"
 
 #: lms/templates/instructor/edx_ace/removebetatester/email/body.html:19
 #, python-format
@@ -7274,16 +7270,16 @@ msgid ""
 "You have been removed as a beta tester for %(course_name)s at %(site_name)s "
 "by a member of the course staff."
 msgstr ""
-"Ви були видалені як бета-тестер для %(course_name)s на %(site_name)s "
-"співробітником курсу."
+"Викладач вилучив вас із бета-тестерів курсу «%(course_name)s» на "
+"%(site_name)s."
 
 #: lms/templates/instructor/edx_ace/removebetatester/email/body.html:26
 msgid ""
 "This course will remain on your dashboard, but you will no longer be part of"
 " the beta testing group."
 msgstr ""
-"Цей курс залишиться на вашій інформаційній панелі, але ви більше не будете "
-"входити до групи бета-тестування."
+"Курс залишиться у розділі «Мої курси», але ви більше не входитимете до групи "
+"бета-тестування."
 
 #: lms/templates/instructor/edx_ace/removebetatester/email/body.txt:3
 #, python-format
@@ -7292,14 +7288,14 @@ msgid ""
 "by a member of the course staff. This course will remain on your dashboard, "
 "but you will no longer be part of the beta testing group."
 msgstr ""
-"Ви були видалені як бета-тестер для %(course_name)s на %(site_name)s "
-"співробітником курсу. Цей курс залишиться на вашій інформаційній панелі, але"
-" ви більше не будете входити до групи бета-тестування."
+"Викладач вилучив вас із бета-тестерів курсу «%(course_name)s» на "
+"%(site_name)s. Курс залишиться у розділі «Мої курси», але ви більше не "
+"входитимете до групи бета-тестування."
 
 #: lms/templates/instructor/edx_ace/removebetatester/email/subject.txt:3
 #, python-format
 msgid "You have been removed from a beta test for %(course_name)s"
-msgstr "Ви були видалені з бета-тестеру курсу для %(course_name)s"
+msgstr "Вас вилучено з бета-тестування курсу «%(course_name)s»"
 
 #: lms/templates/instructor/edx_ace/removebetatester/push/body.txt:4
 #, python-format
@@ -9666,8 +9662,8 @@ msgid ""
 "We hope you're enjoying %(course_name)s! We want to let you know what you "
 "can look forward to in week %(week_num)s:"
 msgstr ""
-"Ми сподіваємося, що вам подобаєтеся!%(course_name)s Ми  повідомляємо, що ви "
-"можете очікувати за тиждень%(week_num)s:"
+"Ми сподіваємося, що вам подобаєтеся! %(course_name)s Ми  повідомляємо, що ви"
+" можете очікувати за тиждень %(week_num)s:"
 
 #: openedx/core/djangoapps/schedules/templates/schedules/edx_ace/courseupdate/email/body.txt:13
 msgid ""
@@ -9682,7 +9678,7 @@ msgstr ""
 #: openedx/core/djangoapps/schedules/templates/schedules/edx_ace/courseupdate/email/subject.txt:4
 #, python-format
 msgid "Welcome to week %(week_num)s"
-msgstr "Вітаємо на тижні%(week_num)s"
+msgstr "Вітаємо на тижні %(week_num)s"
 
 #: openedx/core/djangoapps/schedules/templates/schedules/edx_ace/instructorledcourseupdate/email/body.html:18
 #, python-brace-format
@@ -9740,8 +9736,8 @@ msgid ""
 "problems every week, and participating in the discussion forums. What do you"
 " want to do to keep learning?"
 msgstr ""
-"Багато %(platform_name)s учнів %(course_name)sщотижня  завершують задачІ та "
-"беруть участь в обговореннях на форумах. Що ви хочете зробити, щоб "
+"Багато %(platform_name)s учнів %(course_name)s щотижня  завершують задачІ та"
+" беруть участь в обговореннях на форумах. Що ви хочете зробити, щоб "
 "продовжити навчання?"
 
 #: openedx/core/djangoapps/schedules/templates/schedules/edx_ace/recurringnudge_day10/email/body.html:27
@@ -9844,11 +9840,11 @@ msgid ""
 "An %(platform_name)s certificate is official and easily shareable. Upgrade "
 "by %(user_schedule_upgrade_deadline_time)s."
 msgstr ""
-"Ми сподіваємося, що вам подобаєтеся навчання у нас до цих "
-"пір%(platform_name)s! Підтверджений сертифікат дозволяє вам виділити ваші "
-"нові знання та навички. Сертифікат %(platform_name)s є офіційним і легко "
-"доступним для спільного використання. Оновлення "
-"до%(user_schedule_upgrade_deadline_time)s."
+"Ми сподіваємося, що вам подобаєтеся навчання у нас до цих пір "
+"%(platform_name)s! Підтверджений сертифікат дозволяє вам виділити ваші нові "
+"знання та навички. Сертифікат %(platform_name)s є офіційним і легко "
+"доступним для спільного використання. Оновлення до "
+"%(user_schedule_upgrade_deadline_time)s."
 
 #: openedx/core/djangoapps/schedules/templates/schedules/edx_ace/upgradereminder/email/body.html:20
 #: openedx/core/djangoapps/schedules/templates/schedules/edx_ace/upgradereminder/email/body.txt:21
@@ -9861,9 +9857,9 @@ msgid ""
 msgstr ""
 "Ми сподіваємося, що вам подобаєтеся навчання у нас до цих пір у "
 "%(first_course_name)s ! Підтверджений сертифікат дозволяє вам  виділити ваші"
-" нові знання та навички. Сертифікат%(platform_name)s  є офіційним і легко "
-"доступним для спільного використання. Оновлення "
-"до%(user_schedule_upgrade_deadline_time)s."
+" нові знання та навички. Сертифікат %(platform_name)s  є офіційним і легко "
+"доступним для спільного використання. Оновлення до "
+"%(user_schedule_upgrade_deadline_time)s."
 
 #: openedx/core/djangoapps/schedules/templates/schedules/edx_ace/upgradereminder/email/body.html:35
 #: openedx/core/djangoapps/schedules/templates/schedules/edx_ace/upgradereminder/email/body.html:112
@@ -9922,7 +9918,7 @@ msgstr "Оновити зараз на"
 #: openedx/core/djangoapps/schedules/templates/schedules/edx_ace/upgradereminder/email/subject.txt:5
 #, python-format
 msgid "Upgrade to earn a verified certificate on %(platform_name)s"
-msgstr "Оновіть, щоб заробити підтверджений сертифікат на%(platform_name)s"
+msgstr "Оновіть, щоб заробити підтверджений сертифікат на %(platform_name)s"
 
 #: openedx/core/djangoapps/schedules/templates/schedules/edx_ace/upgradereminder/email/subject.txt:7
 #, python-format
@@ -10230,7 +10226,7 @@ msgid ""
 "We received a deletion request for your account on %(platform_name)s. We're "
 "sorry to see you go!"
 msgstr ""
-"Ми отримали запит на видалення вашого облікового запису%(platform_name)s . "
+"Ми отримали запит на видалення вашого облікового запису %(platform_name)s. "
 "Нам шкода, що ви йдете!"
 
 #: openedx/core/djangoapps/user_api/templates/user_api/edx_ace/deletionnotificationmessage/email/body.html:24
@@ -10255,7 +10251,7 @@ msgid ""
 "please contact %(contact_email)s."
 msgstr ""
 "Це лише інформаційний лист. Якщо ви не ініціювали цей запит,  будь ласка "
-"зверніться до служби%(contact_email)s."
+"зверніться до служби %(contact_email)s."
 
 #: openedx/core/djangoapps/user_api/templates/user_api/edx_ace/deletionnotificationmessage/email/body.html:38
 #: openedx/core/djangoapps/user_api/templates/user_api/edx_ace/deletionnotificationmessage/email/body.txt:19
@@ -10393,7 +10389,7 @@ msgstr "Досвід роботи"
 
 #: openedx/core/djangoapps/user_authn/templates/user_authn/edx_ace/passwordreset/email/body.html:10
 msgid "Password reset"
-msgstr "Оновлення паролю"
+msgstr "Оновлення пароля"
 
 #: openedx/core/djangoapps/user_authn/templates/user_authn/edx_ace/passwordreset/email/body.html:14
 #: openedx/core/djangoapps/user_authn/templates/user_authn/edx_ace/passwordreset/email/body.txt:2
@@ -10402,8 +10398,8 @@ msgid ""
 "You're receiving this e-mail because you requested a password reset for your"
 " user account at %(platform_name)s."
 msgstr ""
-"Ви отримали цього електронного листа тому, що намагалися змінити пароль до "
-"вашого облікового запису на %(platform_name)s."
+"Ви отримали цей електронний лист, тому що намагалися змінити пароль до вашого"
+" облікового запису на %(platform_name)s."
 
 #: openedx/core/djangoapps/user_authn/templates/user_authn/edx_ace/passwordreset/email/body.html:22
 #: openedx/core/djangoapps/user_authn/templates/user_authn/edx_ace/passwordreset/email/body.txt:5
@@ -10412,8 +10408,8 @@ msgid ""
 "However, there is currently no user account associated with your email "
 "address: %(email_address)s."
 msgstr ""
-"Немає облікового запису користувача, пов'язаного з Вашою електронною "
-"адресою: %(email_address)s."
+"Немає облікового запису користувача, пов'язаного з Вашою електронною адресою:"
+" %(email_address)s."
 
 #: openedx/core/djangoapps/user_authn/templates/user_authn/edx_ace/passwordreset/email/body.html:28
 #: openedx/core/djangoapps/user_authn/templates/user_authn/edx_ace/passwordreset/email/body.txt:7
@@ -10452,7 +10448,7 @@ msgid ""
 "associated with %(platform_name)s account. Please sign-in to your account."
 msgstr ""
 "Це підтверджує, що ви успішно змінили свій пароль, пов’язаний з обліковим "
-"записом на%(platform_name)s. Будь ласка, увійдіть у свій обліковий запис."
+"записом на %(platform_name)s. Будь ласка, увійдіть у свій обліковий запис."
 
 #: openedx/core/djangoapps/user_authn/templates/user_authn/edx_ace/passwordresetsuccess/email/body.txt:2
 #, python-format
