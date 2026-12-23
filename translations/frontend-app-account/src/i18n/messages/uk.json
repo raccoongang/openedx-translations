@@ -343,7 +343,7 @@
   "becomePublisherDialog.title": "Стати представником видавництва",
   "becomePublisherDialog.error.unexpected": "Виникла неочікувана помилка. Будь ласка, спробуйте пізніше або зверніться до технічної підтримки.",
   "becomePublisherDialog.instruction": "Вкажіть назву видавництва та контактний номер телефону",
-  "becomePublisherDialog.validation.publisherRequired": "Будь ласка, введіть вашe видавництво.",
+  "becomePublisherDialog.validation.publisherRequired": "Будь ласка, введіть ваше видавництво.",
   "becomePublisherDialog.validation.phoneRequired": "Будь ласка, введіть ваш контактний номер телефону.",
   "becomePublisherDialog.button.cancel": "Скасувати",
   "becomePublisherDialog.button.confirm": "Підтвердити заявку",
