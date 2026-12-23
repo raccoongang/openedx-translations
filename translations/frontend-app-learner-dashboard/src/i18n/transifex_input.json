@@ -35,6 +35,8 @@
   "learnerVariantDashboard.menu.signOut.label": "Sign Out",
   "learnerVariantDashboard.course": "Courses",
   "learnerVariantDashboard.program": "Programs",
+  "learnerVariantDashboard.categories": "Categories",
+  "learnerVariantDashboard.myCourses": "My courses",
   "learnerVariantDashboard.discoverNew": "Discover New",
   "learnerVariantDashboard.logoAltText": "edX, Inc. Dashboard",
   "learnerVariantDashboard.collapseMenuOpenAltText": "Menu",

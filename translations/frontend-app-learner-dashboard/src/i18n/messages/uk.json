@@ -35,6 +35,8 @@
   "learnerVariantDashboard.menu.signOut.label": "Вийти",
   "learnerVariantDashboard.course": "Курси",
   "learnerVariantDashboard.program": "Програми",
+  "learnerVariantDashboard.categories": "Категорії",
+  "learnerVariantDashboard.myCourses": "Мої курси",
   "learnerVariantDashboard.discoverNew": "Ознайомитись з новими курсами ",
   "learnerVariantDashboard.logoAltText": "Панель керування, edX, Inc.",
   "learnerVariantDashboard.collapseMenuOpenAltText": "Меню",
