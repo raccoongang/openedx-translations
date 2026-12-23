@@ -35,6 +35,8 @@
   "learnerVariantDashboard.menu.signOut.label": "Wyloguj się",
   "learnerVariantDashboard.course": "Kursy",
   "learnerVariantDashboard.program": "Programy",
+  "learnerVariantDashboard.categories": "Kategorie",
+  "learnerVariantDashboard.myCourses": "Moje kursy",
   "learnerVariantDashboard.discoverNew": "Odkryj Nowość",
   "learnerVariantDashboard.logoAltText": "Pulpit nawigacyjny edX, Inc",
   "learnerVariantDashboard.collapseMenuOpenAltText": "Menu",
