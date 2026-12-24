@@ -34,6 +34,8 @@
   "header.user.menu.studio": "Головна сторінка в Студії",
   "header.user.menu.maintenance": "Технічні робити",
   "header.label.courseOutline": "Повернутися до плану курсу в Studio",
-  "header.cookie.banner.text": "Ми використовуємо файли cookie на цьому сайті, щоб покращити взаємодію з користувачем. Використовуючи цей веб-сайт, ви погоджуєтеся з цим використанням. Дізнайтеся більше про це в {cookiePolicyLink}. Повний огляд усіх використаних файлів cookie дивіться у ваших особистих налаштуваннях.",
+  "header.cookie.banner.text": "Ми використовуємо файли cookie на цьому сайті для покращення вашого досвіду. Використовуючи цей сайт, ви приймаєте це. Дізнайтесь більше у {cookiePolicyLink}. Щоб отримати повний огляд усіх використовуваних файлів cookie, перегляньте особисті налаштування.",
+  "header.cookie.banner.link.text": "Політиці файлів cookie",
+  "header.cookie.banner.aria.label.text": "Повідомлення про використання файлів cookie на {siteName}.",
   "header.links.categories": "Категорії"
 }
