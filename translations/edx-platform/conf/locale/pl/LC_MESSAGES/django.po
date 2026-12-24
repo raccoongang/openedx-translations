@@ -4692,7 +4692,7 @@ msgstr "{sign_in_link} lub {register_link} ."
 #: lms/templates/lti_provider/user-auth-error.html:30
 #: lms/templates/navigation/navbar-not-authenticated.html:49
 msgid "Sign in"
-msgstr "Zalogować się"
+msgstr "Zaloguj się"
 
 #: lms/djangoapps/courseware/views/views.py:590
 #, python-brace-format
@@ -10273,7 +10273,7 @@ msgstr ""
 #: lms/templates/navigation/navbar-not-authenticated.html:38
 #: themes/stanford-style/lms/templates/register-form.html:272
 msgid "Register"
-msgstr "Rejestr"
+msgstr "Zarejestruj się"
 
 #: openedx/core/djangoapps/user_authn/views/login.py:138
 msgid "There was an error receiving your login information. Please email us."
@@ -26984,7 +26984,7 @@ msgstr "Rozumiem!"
 
 #: lms/templates/widgets/cookie-consent.html:22
 msgid "Learn more"
-msgstr "Ucz się więcej"
+msgstr "Dowiedz się więcej"
 
 #: lms/templates/wiki/includes/article_menu.html:14
 #: lms/templates/wiki/includes/article_menu.html:23
