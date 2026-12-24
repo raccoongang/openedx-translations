@@ -36,5 +36,8 @@
   "header.user.menu.maintenance": "Konserwacja",
   "header.label.courseOutline": "Powrót do zarysu kursu w Studio",
   "header.label.search.nav": "Szukaj treści",
+  "header.cookie.banner.text": "Używamy plików cookie na tej stronie, aby poprawić komfort użytkowania. Korzystając z tej strony, akceptujesz ich użycie. Dowiedz się więcej w {cookiePolicyLink}. Aby uzyskać pełny przegląd wszystkich używanych plików cookie, przejdź do ustawień osobistych.",
+  "header.cookie.banner.link.text": "Polityce plików cookie",
+  "header.cookie.banner.aria.label.text": "Informacja o użyciu plików cookie na stronie {siteName}.",
   "header.links.categories": "Kategorie"
 }
