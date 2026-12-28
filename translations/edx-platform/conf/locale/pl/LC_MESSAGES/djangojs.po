@@ -3487,10 +3487,10 @@ msgstr ""
 #, javascript-format
 msgid "Viewing %s course"
 msgid_plural "Viewing %s courses"
-msgstr[0] "Przeglądanie kursu %s"
-msgstr[1] "Przeglądanie kursów %s"
-msgstr[2] "Przeglądanie kursów %s"
-msgstr[3] "Przeglądanie kursów %s"
+msgstr[0] "Wyświetlanie %s kursu"
+msgstr[1] "Wyświetlanie %s kursów"
+msgstr[2] "Wyświetlanie %s kursów"
+msgstr[3] "Wyświetlanie %s kursów"
 
 #: lms/static/js/discovery/views/search_form.js:57
 #, javascript-format
