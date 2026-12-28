@@ -9921,14 +9921,18 @@ msgstr "Pokaż mniej"
 msgid "LEARN MORE"
 msgstr "UCZ SIĘ WIĘCEJ"
 
+#: lms/templates/discovery/course_card.underscore
+msgid "In progress"
+msgstr "W trakcie"
+
 #: lms/templates/discovery/course_card.underscore:17
 #, python-format
 msgid "Starts: %(start_date)s"
-msgstr "Rozpoczyna się: %(start_date)s"
+msgstr "Start: %(start_date)s"
 
 #: lms/templates/discovery/course_card.underscore:26
 msgid "Starts"
-msgstr "Rozpoczyna się"
+msgstr "Start"
 
 #: lms/templates/discovery/filter_bar.underscore:3
 msgid "Clear All"

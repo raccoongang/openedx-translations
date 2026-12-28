@@ -20196,12 +20196,12 @@ msgstr "Дізнатися більше"
 #: lms/templates/course.html:29 lms/templates/course.html:39
 #: lms/templates/course.html:41
 msgid "Starts"
-msgstr "Розпочинається"
+msgstr "Початок"
 
 #: lms/templates/course.html:31
 #, python-brace-format
 msgid "Starts: {date}"
-msgstr "Починається: {date}"
+msgstr "Початок: {date}"
 
 #: lms/templates/courses_list.html:22
 msgid "View all Courses"
@@ -20454,7 +20454,7 @@ msgstr ""
 #: themes/stanford-style/lms/templates/index.html:22
 #: themes/stanford-style/lms/templates/index.html:23
 msgid "Search for a course"
-msgstr "Знайти курс"
+msgstr "Пошук курсу"
 
 #: lms/templates/index_overlay.html:8
 #, python-brace-format
@@ -22985,7 +22985,7 @@ msgstr "Список курсів"
 #: lms/templates/courseware/courses.html:72
 #: lms/templates/courseware/courses.html:73
 msgid "Refine Your Search"
-msgstr "Уточнити параметри пошуку"
+msgstr "Уточніть свій пошук"
 
 #: lms/templates/courseware/courseware-chromeless.html:100
 #: lms/templates/courseware/courseware.html:307
