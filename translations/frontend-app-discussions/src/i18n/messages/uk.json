@@ -216,7 +216,7 @@
   "discussions.posts.sort.lastActivity": "Нещодавна активність",
   "discussions.posts.sort.commentCount": "Найбільша активність",
   "discussions.posts.sort.voteCount": "Найбільше лайків",
-  "discussions.posts.sort-filter.sortFilterStatus": "{own, select, false {All} true {Own} other {{own}} } {status, select, statusAll {} statusUnread {unread} statusFollowing {followed} statusReported {reported} statusUnanswered {unanswered} statusUnresponded {unresponded} other {{status}} } {type, select, discussion {discussions} question {questions} all {posts} other {{type}} } {cohortType, select, all {} group {in {cohort}} other {{cohortType}} } sorted by {sort, select, lastActivityAt {recent activity} commentCount {most activity} voteCount {most likes} other {{sort}} }",
+  "discussions.posts.sort-filter.sortFilterStatus": "{own, select, false {Усі} true {Мої} other {{own}} } {status, select, statusAll {} statusUnread {непрочитані } statusFollowing {відстежувані } statusReported {} statusUnanswered {} statusUnresponded {} other {{status} } }{type, select, discussion {обговорення} question {питання} all {повідомлення} other {{type}} }{status, select, statusReported { зі скаргами} statusUnanswered { без відповіді} statusUnresponded { без відповіді} other {} }{cohortType, select, all {} group { у когорті {cohort}} other { {cohortType}} }, відсортовані за {sort, select, lastActivityAt {останньою активністю} commentCount {найбільшою активністю} voteCount {кількістю вподобайок} other {{sort}} }",
   "discussions.post.editor.notifyAllLearners": "Сповістити всіх учні",
   "discussion.posts.confirm.email.button": "Надіслати підтвердження посилання",
   "discussions.learner.actions.deleteOrgPosts": "видаляти дописи користувачів у цьому розділі організація",

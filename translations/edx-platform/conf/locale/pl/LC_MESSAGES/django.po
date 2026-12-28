@@ -4568,7 +4568,7 @@ msgstr "Konspekt"
 
 #: lms/djangoapps/courseware/tabs.py:307
 msgid "Dates"
-msgstr "Daktyle"
+msgstr "Daty"
 
 #: lms/djangoapps/courseware/views/index.py:233
 #, python-brace-format
