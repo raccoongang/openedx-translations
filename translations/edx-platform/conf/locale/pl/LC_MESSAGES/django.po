@@ -20222,12 +20222,12 @@ msgstr "UCZ SIĘ WIĘCEJ"
 #: lms/templates/course.html:29 lms/templates/course.html:39
 #: lms/templates/course.html:41
 msgid "Starts"
-msgstr "Rozpoczyna się"
+msgstr "Start"
 
 #: lms/templates/course.html:31
 #, python-brace-format
 msgid "Starts: {date}"
-msgstr "Rozpoczyna się: {date}"
+msgstr "Start: {date}"
 
 #: lms/templates/courses_list.html:22
 msgid "View all Courses"
@@ -20481,7 +20481,7 @@ msgstr ""
 #: themes/stanford-style/lms/templates/index.html:22
 #: themes/stanford-style/lms/templates/index.html:23
 msgid "Search for a course"
-msgstr "Wyszukaj kurs"
+msgstr "Szukaj kursu"
 
 #: lms/templates/index_overlay.html:8
 #, python-brace-format
@@ -23046,7 +23046,7 @@ msgstr "Lista kursów"
 #: lms/templates/courseware/courses.html:72
 #: lms/templates/courseware/courses.html:73
 msgid "Refine Your Search"
-msgstr "Sprecyzuj wyszukiwanie"
+msgstr "Doprecyzuj wyszukiwanie"
 
 #: lms/templates/courseware/courseware-chromeless.html:100
 #: lms/templates/courseware/courseware.html:307

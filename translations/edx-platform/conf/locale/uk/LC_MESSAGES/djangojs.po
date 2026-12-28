@@ -9891,14 +9891,18 @@ msgstr "Показати менше "
 msgid "LEARN MORE"
 msgstr "Дізнатися більше"
 
+#: lms/templates/discovery/course_card.underscore
+msgid "In progress"
+msgstr "Відкритий курс"
+
 #: lms/templates/discovery/course_card.underscore:17
 #, python-format
 msgid "Starts: %(start_date)s"
-msgstr "Починається: %(start_date)s"
+msgstr "Початок: %(start_date)s"
 
 #: lms/templates/discovery/course_card.underscore:26
 msgid "Starts"
-msgstr "Розпочинається"
+msgstr "Початок"
 
 #: lms/templates/discovery/filter_bar.underscore:3
 msgid "Clear All"
